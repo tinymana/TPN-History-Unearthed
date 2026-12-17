@@ -20,6 +20,7 @@ export function direct(seg, D) {
       prev = c.do; continue }
     const l = e.l, r = hash(seg.id + e.i), d = l.e - l.s, at = l.s - .12, last = out.at(-1); if (l.who !== me) continue
     if (hot || seg.grave) { if (!P) cut(at, r < .5 ? 'close' : 'host', {}); prev = 'line'; continue }
+    if (P && D.act?.(l.act) && P.mode !== 'full') { cut(at, D.act(l.act), { pri: 1 }); prev = 'line'; continue }
     if (P && l.look !== 'cam' && P.mode !== 'full') { const up = l.s - seen; if (D.dense[P.p.type] && up > 1.2) cut(at, side(), { full: 'panel', pri: last.full === 'panel' ? 0 : 1 }); else if (up > 3.5 && !last.full) cut(at, r < .5 ? side() : D.route(P.p.type, P.mode, seg)); prev = 'line'; continue }
     if (last.full === 'panel' && P?.mode === 'full' && at < last.s + 3) { prev = 'line'; continue }
     const A = D.act?.(l.act); if (A) cut(at, A, { pri: 1 }); else if (l.mood === 'whisper') cut(at, 'close', { pri: 1 }); else if (P && D.dense[P.p.type]) cut(at, side(), { pri: 1 }); else if (last.full || D.screens[last.cam]) cut(at, P ? side() : 'host', { pri: 1 }); else if (last.cam === 'close' && d < 4 && prev === 'beat' && l.mood !== 'excited') { prev = 'line'; continue } else if (prev !== 'line' || hash(e.i + seg.id) < .42) cut(at, l.mood === 'disbelief' && r < .4 ? 'slow' : solo(r))

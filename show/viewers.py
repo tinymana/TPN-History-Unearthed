@@ -6,6 +6,7 @@ Four things can happen to a question:
   care     it's about something serious. It's answered kindly, or left out
   help     somebody might be in danger. It never goes on air, and the dashboard asks a person to look at it now"""
 import calendar, collections, json, os, re, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request
+from . import script
 COMMANDS, ALIAS, NAMES = {}, {}, "host"                  # program.py fills these in: command -> (kind of segment, topic)
 LEET = str.maketrans("013457@$!|", "oieastasil")
 # whole words, after accents and number-letters are undone. Plain swearing is bleeped out of the show the same way: it never gets on
@@ -178,7 +179,7 @@ def mailbox(room, S, on_air, stop=None):
         if not S["web_questions"] or S["viewers"] == "off": WEB["status"] = "off"; wait = 30
         elif on_air():
             try:
-                r = urllib.request.Request(S["web_questions"], json.dumps({"take": True}).encode(), {"content-type": "application/json", "x-show": NAMES.split("|")[0], "x-show-key": os.environ.get("SHOW_WEB_KEY", "")})
+                r = urllib.request.Request(S["web_questions"], json.dumps({"take": True}).encode(), {"content-type": "application/json", "x-show": script.WHO[0], "x-show-key": os.environ.get("SHOW_WEB_KEY", "")})
                 with urllib.request.urlopen(r, timeout=20) as f: L = json.load(f).get("questions", [])
                 for q in L[:20]: room.submit("web-" + str(q.get("who", "")), str(q.get("name", "")), str(q.get("text", "")), "web")
                 WEB["status"] = "listening"; wait = 15
