@@ -41,7 +41,6 @@ The first start records Dr. Zara's episodes, which takes a while. She goes on ai
 | `episodes/shelf/` | her episodes as plain text. Put your own in `episodes/mine/` |
 | `studio/` | the picture: Dr. Zara, her study and the graphics |
 | `index.html`, `site/` | the website |
-| `web/` | a question box for websites. Not used here: Dr. Zara doesn't take questions |
 | `tools/` | turns the Blender files and sounds into what the page uses |
 
 More in [how it works](docs/HOW_IT_WORKS.md), [where the facts come from](docs/DATA_SOURCES.md) and [writing an episode](docs/WRITING_EPISODES.md).
