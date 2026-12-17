@@ -1,0 +1,64 @@
+kind: feature
+title: The king who was rubbed out
+source: Wikipedia: Hatshepsut | https://en.wikipedia.org/wiki/Hatshepsut
+source: Wikipedia: Mortuary temple of Hatshepsut | https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut
+source: The Metropolitan Museum of Art, Hatshepsut | https://www.metmuseum.org/
+panel face = picture | wiki:Hatshepsut | Hatshepsut | The Metropolitan Museum of Art
+panel tem = picture | wiki:Mortuary temple of Hatshepsut | Her temple at Deir el-Bahari | Djeser-Djeseru, the holy of holies
+panel punt = picture | wiki:Land of Punt | The voyage to Punt | From the walls of her temple
+panel kar = picture | wiki:Karnak | Karnak | One of her obelisks is still standing
+panel thu = picture | wiki:Thutmose III | Thutmose III | Her stepson, her nephew, and the man with the chisel
+panel m = map | The voyage to Punt ~ About 1470 BC | view 36,20,34 | Thebes @ 25.72,32.61 | Punt? @ 14.5,40.5 | route: 26.1,34.28 > 23,36.5 > 19,38.5 > 15.5,40.0
+panel t = timeline | Who was on the throne | about 1479 BC: Thutmose II dies. The heir is a small child | about 1472 BC: Hatshepsut is king | about 1458 BC: She dies. Thutmose III rules alone | about 1438 BC: Her names are cut out | 1800s: Somebody notices the gaps
+panel v = verdict | Why was she erased? | Established: It was done late, around twenty years after she died | Debated: A family grudge | Theory: To keep the line of succession tidy for his son
+ZARA (whisper; look=cam; act=lean): I'm going to show you a gap.
+* beat 1
+ZARA (plain; look=cam; std=established): It's a wall in Egypt. It's covered in carving, beautiful, crisp, three and a half thousand years old. There are gods, and offerings. And right in the middle, where the king ought to be, somebody's taken a chisel and cut the king out. Very neatly. Just the outline left.
+ZARA (plain; look=cam): So you can see exactly what shape of person isn't there.
+* beat 1.2
+ZARA (excited; look=cam; act=gesture; std=established): And in the eighteen hundreds, when people first learned to read hieroglyphs again, they stood in front of walls like that and scratched their heads. Because here and there, the chisel had missed a bit. And the words round the missing king kept saying she.
+* show face full
+* beat 1.4
+ZARA (grand; look=wall; std=established): Hatshepsut. It means foremost of noble women. And she was king of Egypt for about twenty years.
+* hide
+ZARA (plain; look=cam; act=count; std=established): So how do you get there? She was a king's daughter. She married the next king, her own half-brother, as they did. She had a girl. He had a boy, with somebody else. And then he died, and the new king of Egypt was a toddler.
+* show t full
+ZARA (plain; look=wall; std=established): So Hatshepsut ran things for him. That was perfectly normal. Queens had done it before. You keep the seat warm, and then you hand it over.
+ZARA (dry; look=cam; std=established): And somewhere around the seventh year, she stopped keeping it warm, and sat in it.
+* hide
+ZARA (plain; look=cam; std=debated): Why? We don't know. People used to write about her as a scheming stepmother. It tells you more about the people writing. There may have been a threat to the throne. She may have simply been the best person for the job, and noticed.
+ZARA (excited; look=cam; act=gesture; std=established): And here's the problem she had. The Egyptians had a word for king. They didn't really have a word for a woman who was one. A king's statue had a kilt, and a crown, and a false beard. So she had herself carved with the kilt, and the crown, and the beard. And quite often the writing next to it still said daughter. She.
+ZARA (warm; look=cam): She wasn't fooling anybody. She wasn't trying to. She was saying, this is what a king looks like, and it's me.
+* show tem full
+* beat .8
+ZARA (grand; look=wall; std=established): She built, and how. This is her temple, at Deir el-Bahari. Three great terraces, up against a cliff. There were trees growing in front of it. You can still see the pits where they were planted. If you dropped it into a modern city, the architect would win a prize.
+* hide
+ZARA (plain; look=cam; std=established): And inside, on the walls, she told everybody about her favourite thing. She'd sent some ships.
+* show m
+ZARA (plain; look=map; act=map; std=established): They went down the Red Sea, to a place the Egyptians called Punt. God's land, they said, where the incense comes from.
+ZARA (dry; look=map; std=debated): And nobody's completely sure where that was. Eritrea, perhaps, or Ethiopia, or Somalia. Scientists have tested mummified baboons that came from there, and the baboons point to about here. I do love a job where the witness is a baboon.
+* show punt full
+ZARA (excited; look=wall; std=established): But look at what they brought home. Gold, ebony, and leopard skins. Live animals. And whole myrrh trees, thirty-one of them, with their roots in baskets, carried by men on poles, up a gangplank. The artists drew the fish under the boats so carefully that you can tell what kind they are.
+* hide
+ZARA (tender; look=cam; std=established): That's what she put on the wall. Other kings put battles. She did fight, or her armies did. But what she wanted you to remember was that she'd sent people somewhere, and they'd come back with trees.
+* show kar full
+ZARA (plain; look=wall; std=established): At Karnak she put up obelisks, each cut from a single piece of granite, nearly a hundred feet tall, with the tops covered in gold and silver. One of them's still standing. It's the tallest ancient obelisk left in Egypt. And on the base she carved a little note, about how she wondered what people would say, in years to come, when they saw what she'd done.
+* beat 1.2
+ZARA (whisper; look=cam; act=lean): She wondered what we'd say.
+* hide
+* beat 1
+ZARA (plain; look=cam; std=established): She died in about 1458 BC. Her stepson, Thutmose the Third, had waited a long time. He went on to be one of the greatest soldiers Egypt ever had.
+* show thu full
+ZARA (plain; look=wall; std=established): And one day, he sent in the men with chisels. They took her name off the walls. They pulled down her statues at the temple, broke them up, and threw them in a quarry. Kings who made lists of kings left her out.
+* show v full
+ZARA (plain; look=wall; std=theory): For a long time everybody said, well, he hated her. But it didn't happen when she died. It happened about twenty years later, when he was getting old, and thinking about his own son. So perhaps it wasn't rage. Perhaps it was paperwork. A tidy line, from father to son, and no awkward questions about whether a woman could do it.
+* hide
+ZARA (stern; look=cam): Which, if you ask me, is colder.
+* beat 1.2
+ZARA (plain; look=cam; std=established): In the 1920s, archaeologists found that quarry. Thousands and thousands of pieces of granite and limestone. A nose. A knee. Half a crown. And very slowly, over years, they put her back together.
+* show face full
+ZARA (grand; look=wall): So here she is.
+* beat 1.2
+* hide
+ZARA (tender; look=cam; act=lean): They did everything they could think of. They took her name, and her face, and her place in the list. And they left the outline on the wall.
+ZARA (warm; look=cam; act=hat): Always look at the gaps, explorers. Somebody went to a lot of trouble over them.

@@ -1,0 +1,18 @@
+kind: sixty
+title: The richest man in the world
+source: Wikipedia: Mansa Musa | https://en.wikipedia.org/wiki/Mansa_Musa
+source: Wikipedia: Catalan Atlas | https://en.wikipedia.org/wiki/Catalan_Atlas
+panel m = map | Musa's journey ~ 1324 | view 12,20,74 | Mali @ 12.6,-8.0 | Cairo @ 30.04,31.24 | Mecca @ 21.42,39.83 | route: 12.6,-8.0 > 16.77,-3.0 > 23.5,0 > 27.2,14 > 30.04,31.24 > 28.0,34.7 > 21.42,39.83
+panel p = picture | wiki:Catalan Atlas | The Catalan Atlas | 1375. He's the one holding the gold
+* sfx clock
+ZARA (excited; look=cam; act=chop): Sixty seconds. Mansa Musa. Go.
+* show m
+ZARA (excited; look=map; std=established): He rules Mali, in West Africa, and Mali has gold. In 1324 he sets off for Mecca, across the Sahara, with thousands of people, and camel after camel carrying gold dust.
+ZARA (excited; look=cam; std=established): He gets to Cairo. He's generous. He gives gold to officials, to the poor, to more or less anybody.
+ZARA (disbelief; look=cam; std=established): He gives away so much that the price of gold falls! A writer who visited years later, al-Umari, said it still hadn't recovered after twelve years. One man went on holiday, and broke the currency.
+* show p full
+ZARA (plain; look=wall; std=established): On the way home, he runs short, and has to borrow. But word's out. Fifty years later, a mapmaker in Majorca draws the Sahara, and puts a king there, holding a lump of gold.
+* hide
+ZARA (warm; look=cam; std=established): And what did he do with the rest? He built mosques, and he brought back scholars. Timbuktu became a city of books.
+* sfx chime
+ZARA (dry; look=cam): Time. He gave it all away, and he's still remembered as the richest man who ever lived. There's something in that.

@@ -1,0 +1,16 @@
+kind: sixty
+title: The pen that came home from the moon
+source: Wikipedia: Apollo 11 | https://en.wikipedia.org/wiki/Apollo_11
+source: NASA, Apollo 11 | https://www.nasa.gov/mission/apollo-11/
+panel p = picture | wiki:Buzz Aldrin | Buzz Aldrin, photographed by Neil Armstrong | NASA, July 1969
+* sfx clock
+ZARA (excited; look=cam; act=chop): Sixty seconds. The moon. Go!
+ZARA (excited; look=cam; std=established): July 1969. Neil Armstrong and Buzz Aldrin are heading for the surface. Michael Collins stays in orbit, alone. The computer throws up an alarm. The landing site's full of boulders. Armstrong takes over, and puts it down with less than a minute of fuel left.
+* show p full
+ZARA (plain; look=wall; std=established): They walk about for two and a half hours. They pick up forty-seven pounds of rock. Hundreds of millions of people are watching.
+* hide
+ZARA (whisper; look=cam; act=lean; std=established): And then, back inside, somebody notices something on the floor. It's a switch. It's snapped off. And it's the one that arms the engine, to take them home.
+* beat .8
+ZARA (warm; look=cam; std=established): So Aldrin took a felt-tip pen out of his pocket, and pushed it in the hole. And it worked.
+* sfx chime
+ZARA (dry; look=cam): Time. The most expensive journey in history, and it came down to whether anybody had a pen.

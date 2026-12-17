@@ -1,0 +1,28 @@
+@font-face { font-family: Cinzel; font-weight: 700; src: url(fonts/cinzel-latin-700-normal.woff2) format("woff2") }
+@font-face { font-family: Alegreya; font-weight: 500; src: url(fonts/alegreya-latin-500-normal.woff2) format("woff2") }
+@font-face { font-family: Alegreya; font-weight: 500; src: url(fonts/alegreya-latin-ext-500-normal.woff2) format("woff2"); unicode-range: U+0100-02FF, U+1E00-1EFF }
+@font-face { font-family: Alegreya; font-weight: 500; font-style: italic; src: url(fonts/alegreya-latin-500-italic.woff2) format("woff2") }
+@font-face { font-family: Alegreya; font-weight: 700; src: url(fonts/alegreya-latin-700-normal.woff2) format("woff2") }
+@font-face { font-family: "Alegreya Sans"; font-weight: 500; src: url(fonts/alegreya-sans-latin-500-normal.woff2) format("woff2") }
+@font-face { font-family: "Alegreya Sans"; font-weight: 700; src: url(fonts/alegreya-sans-latin-700-normal.woff2) format("woff2") }
+* { box-sizing: border-box; margin: 0 }
+html, body { height: 100%; background: #04060f; overflow: hidden; color: #f6ecd2; font-family: Alegreya, serif }
+body { display: grid; place-items: center }
+#tv { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16/9; overflow: hidden; container-type: size; background: #060a1a }
+#c, #fx { position: absolute; inset: 0; width: 100%; height: 100% }
+.plate { position: absolute; left: 4.2%; bottom: 7%; opacity: 0; max-width: 62% }
+#l3 b { display: block; width: max-content; background: linear-gradient(#ecd9ae, #d8bd82); color: #38230f; padding: .18em .9em .10em; font: 700 3.1cqw/1.2 Cinzel, serif; letter-spacing: .03em; border: .16cqw solid #a87831; box-shadow: 0 .3cqw 1cqw #0008 }
+#l3 span { display: block; width: max-content; background: #0b1330f2; padding: .28em 1em .34em; font-size: 2cqw; font-style: italic; border-left: .4cqw solid #d9ab52; margin-left: 1.2cqw }
+#tag { left: auto; right: 2.8%; top: 4.6%; bottom: auto; display: flex; align-items: baseline; gap: .6em; background: #0b1330ee; border: .12cqw solid #d9ab52; padding: .22em .8em .3em; font: 500 1.65cqw/1.3 "Alegreya Sans", sans-serif; transition: opacity .35s }
+#tag b { font-weight: 700 } #tag.established b { color: #8fd6a0 } #tag.debated b { color: #ffc15e } #tag.theory b { color: #a9c1ff } #tag.legend b { color: #ff9d86 }
+#strap { display: none }
+#bug { position: absolute; right: 2.8%; bottom: 5.4%; width: 10.5%; filter: drop-shadow(0 .2cqw .6cqw #000b); transition: opacity .3s }
+#bug.up { opacity: .9 }
+#sample { display: none }
+#cap { position: absolute; left: 13%; right: 13%; bottom: 5.6%; text-align: center; font-size: 2.6cqw; line-height: 1.26; font-weight: 500; text-wrap: balance }
+#cap span { background: #060a1adb; padding: .08em .5em .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone }
+#load { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 2.4cqw; background: radial-gradient(circle at 50% 42%, #16245a, #060a1a 70%); transition: opacity .6s; z-index: 5; text-align: center; padding: 4% }
+#load img { width: 44cqw } #load p { font-size: 2.2cqw; font-style: italic }
+#ui { position: absolute; left: 50%; bottom: 3%; transform: translateX(-50%); display: flex; gap: .7rem; z-index: 4; transition: opacity .4s } #ui.idle { opacity: 0 } #ui:focus-within { opacity: 1 } .obs #ui { display: none }
+#ui button { font: 700 1rem "Alegreya Sans", sans-serif; color: #38230f; background: #ecd9ae; border: 1px solid #a87831; padding: .6rem 1rem; min-height: 44px; cursor: pointer } #ui button:hover { background: #fff0c9 } #ui button:focus-visible { outline: 3px solid #fff; outline-offset: 2px } #ui button[aria-pressed=false] { opacity: .7 }
+@media (max-width: 640px) { #ui button { padding: .5rem .6rem; font-size: .85rem } }

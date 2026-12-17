@@ -1,0 +1,4 @@
+kind: opening
+title: History Unearthed
+ZARA (grand): Every era has a story.
+ZARA (warm): Let's dig in.

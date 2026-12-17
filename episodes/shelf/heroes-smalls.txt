@@ -1,0 +1,28 @@
+kind: heroes
+title: The man who stole a ship
+source: Wikipedia: Robert Smalls | https://en.wikipedia.org/wiki/Robert_Smalls
+source: US National Park Service | https://www.nps.gov/people/robert-smalls.htm
+panel p = picture | wiki:Robert Smalls | Robert Smalls | Pilot, captain, congressman
+panel s = picture | wiki:USS Planter (1862) | The Planter | Charleston harbour, 1862
+panel m = map | Charleston ~ 13 May 1862 | view -79.9,32.7,1.6 | Charleston @ 32.78,-79.93 | Fort Sumter @ 32.752,-79.875 | route: 32.775,-79.925 > 32.765,-79.90 > 32.748,-79.868 > 32.69,-79.80
+panel t = timeline | A life | 1839: Born enslaved, in Beaufort | 1862: Takes the Planter | 1863: Captain of the ship | 1874: Elected to Congress | 1915: Dies in his own house
+ZARA (plain; look=cam): It's three in the morning, the thirteenth of May, 1862. Charleston harbour, South Carolina, in the middle of the Civil War.
+* show s full
+ZARA (plain; look=wall; std=established): This is the Planter, a Confederate ship. Her white officers have gone ashore for the night, which they're not supposed to do. And the man who steers her, who is twenty-three and enslaved, has noticed that they do it.
+* hide
+ZARA (whisper; look=cam; act=lean; std=established): His name's Robert Smalls. He puts on the captain's straw hat. He starts the engines. He stops at another wharf, and he picks up his wife, his children, and the families of his crew.
+* show m
+ZARA (plain; look=map; act=map; std=established): And then he sails out past five Confederate positions. At every one he gives the right signal on the whistle, because he's heard it given a thousand times. He stands the way the captain stands.
+* sfx boom
+ZARA (grand; look=map; std=established): The last one is Fort Sumter. If they look closely, everybody on that boat is dead. He pulls the cord. He waits.
+* beat 1.8
+ZARA (warm; look=cam; std=established): And they wave him through.
+* hide
+ZARA (excited; look=cam; act=wonder; std=established): He ran up a white bedsheet and steered for the Union fleet. He brought them the ship, the guns, and a codebook. And sixteen people, who were free by breakfast.
+* show t full
+ZARA (plain; look=wall; std=established): He went on to captain that same ship. He was elected to the United States Congress. And after the war, he bought the house in Beaufort where he and his mother had been enslaved.
+* show p full
+* beat .8
+ZARA (tender; look=wall; std=established): His former owner's widow came back there once, old and confused, thinking it was still her home. The family's account is that he let her stay.
+* hide
+ZARA (plain; look=cam): I don't have a joke for that one. I just think everybody should know his name.

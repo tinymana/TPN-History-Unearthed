@@ -1,0 +1,24 @@
+kind: lost
+title: The city across the river from St. Louis
+source: Wikipedia: Cahokia | https://en.wikipedia.org/wiki/Cahokia
+source: UNESCO, Cahokia Mounds State Historic Site | https://whc.unesco.org/en/list/198/
+panel m = map | Cahokia ~ On the Mississippi | view -91,39,34 | Cahokia @ 38.66,-90.06
+panel p = picture | wiki:Monks Mound | Monks Mound | Built by hand, one basket of earth at a time
+panel c = card | Cahokia, at its height | When: About 1050 to 1200 | People: Perhaps 10,000 to 20,000 | Mounds: About 120 | Today: A World Heritage Site
+ZARA (warm; look=cam): Quick question. It's the year eleven hundred. Name a city in North America.
+* beat 1.8
+ZARA (dry; look=cam): Don't feel bad. They didn't teach me either.
+* show m
+ZARA (plain; look=map; act=map; std=established): It was here. Just across the Mississippi from where St. Louis is now. We call it Cahokia. We don't know what the people who lived there called it.
+* show c full
+ZARA (plain; look=wall; std=established): At its height, around nine hundred years ago, somewhere between ten and twenty thousand people lived here. There may have been more people in Cahokia than in London.
+* show p full
+* beat 1
+ZARA (grand; look=wall; act=point; std=established): And this is Monks Mound. It's about a hundred feet tall, and its base covers more ground than the Great Pyramid's. There were no horses and no carts. People carried the earth here in baskets. Millions and millions of them.
+ZARA (plain; look=cam; act=gesture; std=established): There was a grand plaza, levelled by hand. There were circles of tall wooden posts that lined up with the sunrise. Traders brought copper from the Great Lakes and shells from the Gulf.
+* hide
+ZARA (plain; look=cam; std=debated): And by about 1350 it was empty. Floods, drought, politics, a palisade wall that suggests somebody was worried about something. Historians don't agree. It was probably more than one thing. It usually is.
+ZARA (tender; look=cam): The people didn't disappear. They moved, and their descendants belong to Native nations today, who could have told everybody this was a city if anybody had thought to ask.
+* beat .8
+ZARA (stern; look=cam): People once built a motorway through part of it.
+ZARA (dry; look=cam; act=sigh): I have to go and stand in a cupboard for a minute.

@@ -1,0 +1,22 @@
+kind: meanwhile
+title: The year 1150, all at once
+source: Wikipedia: Angkor Wat | https://en.wikipedia.org/wiki/Angkor_Wat
+source: Wikipedia: Great Zimbabwe | https://en.wikipedia.org/wiki/Great_Zimbabwe
+source: Wikipedia: Hildegard of Bingen | https://en.wikipedia.org/wiki/Hildegard_of_Bingen
+panel m = map | About the year 1150 | view 20,15,290 | Cahokia @ 38.66,-90.06 | Hildegard @ 49.97,7.90 | Great Zimbabwe @ -20.27,30.93 | Angkor Wat @ 13.41,103.87 | Rapa Nui @ -27.12,-109.35
+panel a = picture | wiki:Angkor Wat | Angkor Wat | Cambodia, first half of the 1100s
+panel z = picture | wiki:Great Zimbabwe | Great Zimbabwe | Walls with no mortar at all
+panel h = picture | wiki:Hildegard of Bingen | Hildegard of Bingen | Having a vision, and writing it down
+ZARA (warm; look=cam; act=lean): Meanwhile, Elsewhere. Pick a year. I'll pick for you. Around 1150.
+* show m
+ZARA (excited; look=map; act=map): Now, look at the whole world at once. None of these people have ever heard of each other.
+* show a full
+ZARA (grand; look=wall; std=established): In Cambodia, they're finishing Angkor Wat. It's the largest religious building on Earth, carved all over, with a moat you could lose a village in. King Suryavarman has been at it for most of his reign.
+* show z full
+ZARA (plain; look=wall; std=established): In southern Africa, Great Zimbabwe is growing. It's a stone city, and it got rich on cattle and gold. Those walls are fitted together so well that nobody needed mortar.
+* show h full
+ZARA (warm; look=wall; std=established): And by the Rhine, a nun called Hildegard has just moved out of her monastery, and started her own. She writes music, and medicine, and letters telling off the emperor. She's in her fifties, and she's only getting going.
+* hide
+ZARA (plain; look=cam; std=established): In Cahokia, on the Mississippi, they're lining up posts with the sunrise. In Oxford, some teachers have started giving lessons, and it may catch on.
+* beat 1
+ZARA (tender; look=cam): We learn history as if it stood in a queue. It never did. It was all happening at once, everywhere, the whole time. It still is.

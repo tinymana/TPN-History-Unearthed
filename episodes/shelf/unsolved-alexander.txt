@@ -1,0 +1,20 @@
+kind: unsolved
+title: Where did they put Alexander?
+source: Wikipedia: Tomb of Alexander the Great | https://en.wikipedia.org/wiki/Tomb_of_Alexander_the_Great
+source: Wikipedia: Alexander the Great | https://en.wikipedia.org/wiki/Alexander_the_Great
+panel m = map | The journey of a body | view 35,32,30 | Babylon @ 32.54,44.42 | Memphis @ 29.85,31.25 | Alexandria @ 31.20,29.92 | route: 32.54,44.42 > 35.5,40 > 33.5,36.3 > 31.2,32.5 > 29.85,31.25 > 31.20,29.92
+panel p = picture | wiki:Alexander the Great | Alexander the Great | Mosaic from Pompeii
+panel t = timeline | Last seen in Alexandria | 323 BC: He dies in Babylon | 321 BC: Ptolemy takes the body | 30 BC: Augustus visits | AD 215: Caracalla visits. The last we hear | about AD 390s: Nobody can say where it is
+ZARA (plain; look=cam): How do you lose Alexander the Great?
+* show p full
+ZARA (plain; look=wall; std=established): He was the most famous man alive. He'd conquered everything from Greece to India, and he was thirty-two. And in 323 BC, in Babylon, he died.
+* show m
+ZARA (excited; look=map; act=map; std=established): They built him a golden carriage the size of a small temple, and set off very slowly towards Macedonia. And on the way, one of his generals, Ptolemy, stole him. He simply took the body, and went to Egypt. Because whoever had Alexander looked like the heir.
+* show t full
+ZARA (plain; look=wall; std=established): He ended up in Alexandria, in the middle of the city, and for centuries people came to see him. Julius Caesar came. Augustus came, and laid flowers on him. One writer says he bent down to kiss him, and knocked a bit off his nose.
+ZARA (dry; look=cam; std=legend): That writer was working two hundred years later. But I want it to be true so badly.
+* hide
+ZARA (plain; look=cam; std=established): The last visit anybody recorded was in 215. After that there were riots, and wars, and an earthquake, and a great wave. And by about the year four hundred, a preacher could ask his listeners, where is the tomb of Alexander? And he expected them not to know.
+* beat 1.2
+ZARA (plain; look=cam; std=established): People have looked for it well over a hundred times. He's most likely under the modern city. Under a road. Under a car park. Under somebody's kitchen.
+ZARA (whisper; look=cam; act=lean): He wanted to rule the whole world, and to be remembered in every corner of it. And we put him down somewhere, and we can't think where.

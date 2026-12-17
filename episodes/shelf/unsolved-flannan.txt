@@ -1,0 +1,22 @@
+kind: unsolved
+title: The lighthouse with nobody in it
+source: Wikipedia: Flannan Isles Lighthouse | https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+source: Northern Lighthouse Board | https://www.nlb.org.uk/history/flannan-isles/
+panel m = map | The Flannan Isles ~ Outer Hebrides, Scotland | view -6,57.6,9 | Flannan Isles @ 58.29,-7.59 | Lewis @ 58.21,-6.39
+panel p = picture | wiki:Flannan Isles Lighthouse | Flannan Isles Lighthouse | Lit for the first time in December 1899
+panel v = verdict | What do we actually know? | Established: Three keepers gone. No bodies ever found | Established: The west landing was wrecked by the sea | Theory: A great wave took them while they were securing gear | Legend: The unfinished meal, and the strange log book
+* sfx wind
+ZARA (whisper; look=cam; act=lean): Boxing Day, 1900. A boat comes in to the Flannan Isles, off the west of Scotland. And nobody's there to meet it.
+* show m
+ZARA (plain; look=map; act=map; std=established): It's as far out as you can imagine. A lump of rock, about twenty miles beyond the Hebrides, and a lighthouse, with three keepers. James Ducat, Thomas Marshall, and Donald McArthur.
+* show p full
+ZARA (plain; look=wall; std=established): The relief keeper, Joseph Moore, climbs up. The gate's shut. The door's shut. The beds are empty. The clock has stopped. The lamp's clean, and filled, and ready to light. Two sets of oilskins are gone. One set is still on its hook.
+* hide
+* beat 1.4
+ZARA (plain; look=cam; std=established): They never found them.
+ZARA (stern; look=cam; act=chop; std=legend): Now. You may have heard there was a meal on the table, half eaten, and a chair knocked over. There wasn't. That comes from a poem, written years later. And the log book with the keepers weeping and praying? Somebody made that up.
+* show v full
+ZARA (plain; look=wall; std=theory): What the investigator did find was the west landing. Iron railings bent over. A box of gear smashed, more than a hundred feet above the sea. He thought two of them had gone down to save the equipment, and a wave came. And perhaps the third ran out to help, without stopping for his coat.
+* hide
+* beat 1.2
+ZARA (tender; look=cam): Nobody can prove it. But I think about that one coat. It isn't a ghost story. It's a man who heard his friends shout.

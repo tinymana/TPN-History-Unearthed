@@ -1,0 +1,24 @@
+kind: mistakes
+title: The ship that sailed for twenty minutes
+source: Wikipedia: Vasa (ship) | https://en.wikipedia.org/wiki/Vasa_(ship)
+source: Vasa Museum, Stockholm | https://www.vasamuseet.se/en
+panel p = picture | wiki:Vasa (ship) | The warship Vasa | Raised in 1961. Vasa Museum, Stockholm
+panel n = number | 1,300 m | How far she got | Vasa Museum
+ZARA (warm; look=cam; act=papers): History's Biggest Mistakes. And this one floated. Briefly.
+* show p full
+ZARA (grand; look=wall; std=established): The Vasa. Built for the king of Sweden, Gustavus Adolphus, who was at war and in a hurry. Sixty-four guns, on two decks. Hundreds of carved figures, painted in colours you could hear.
+* hide
+ZARA (plain; look=cam; act=lean; std=established): Now, before she sailed, they did a test. They had thirty men run from one side of the deck to the other, and back, to see how much she rocked.
+ZARA (dry; look=cam; std=established): They did it three times. Then the admiral made them stop. Because she was about to fall over. At the dock.
+* beat 1.4
+ZARA (disbelief; look=cam): And nobody told the king!
+ZARA (plain; look=cam; std=established): So on the tenth of August, 1628, with half of Stockholm watching, she set off with her gunports open to fire a salute. There was a gust of wind. She leaned. She straightened up. There was another gust. And the water came in through the ports.
+* show n full
+* beat 1
+ZARA (plain; look=wall; std=established): Thirteen hundred metres.
+* hide
+ZARA (tender; look=cam; std=established): About thirty people died, and it was within sight of the shore. Some of them had their families aboard, just for the trip.
+ZARA (plain; look=cam; std=established): There was an inquiry. They asked who was to blame. The builder had followed the plans, and the king had approved the plans, and at that point the inquiry went rather quiet. Nobody was ever punished.
+ZARA (warm; look=cam; act=gesture; std=established): But the Baltic is cold, and not very salty, and the worm that eats wooden ships doesn't care for it. So in 1961 they lifted her out, very nearly whole, after three hundred and thirty-three years.
+* beat .8
+ZARA (dry; look=cam; act=shrug): If you must fail, fail somewhere with good preservation.

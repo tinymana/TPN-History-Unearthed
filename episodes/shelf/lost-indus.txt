@@ -1,0 +1,25 @@
+kind: lost
+title: The cities with no kings
+source: Wikipedia: Indus Valley Civilisation | https://en.wikipedia.org/wiki/Indus_Valley_Civilisation
+source: UNESCO, Archaeological Ruins at Moenjodaro | https://whc.unesco.org/en/list/138/
+panel m = map | The Indus cities ~ About 2600 to 1900 BC | view 71,27,38 | area: Indus @ 27.5,70.5,8 | Mohenjo-daro @ 27.32,68.14 | Harappa @ 30.63,72.86 | Dholavira @ 23.89,70.21
+panel p = picture | wiki:Mohenjo-daro | Mohenjo-daro | In what is now Pakistan
+panel s = picture | wiki:Indus script | Seals from the Indus cities | The writing has never been read
+panel v = verdict | What do we actually know? | Established: Planned cities, drains, trade as far as Mesopotamia | Debated: Who ran them, and what the writing says | Theory: That shifting rain and rivers emptied the cities
+ZARA (plain; look=cam): I want to show you a city with something missing. See if you can spot it.
+* show m
+ZARA (plain; look=map; act=map; std=established): More than four thousand years ago, while the pyramids were still new, there were cities all along here. The Indus valley, across Pakistan and northwest India. At its height, perhaps millions of people.
+* show p full
+ZARA (warm; look=wall; act=point; std=established): This is Mohenjo-daro. Straight streets, laid out on a grid. Bricks, all made to the same proportions, in cities hundreds of miles apart. And under the streets, drains. Covered ones. Ordinary houses had washrooms.
+ZARA (excited; look=cam; act=wonder): Four and a half thousand years ago! There are hotels that haven't managed it.
+* hide
+ZARA (whisper; look=cam; act=lean): So. Did you spot it? What's missing?
+* beat 1.6
+ZARA (plain; look=cam; act=count; std=established): No great palace that anybody can agree on. No royal tombs. No statues of a king standing on his enemies. We've dug for a hundred years, and we can't find the person in charge.
+* show s full
+ZARA (plain; look=wall; std=established): They could write. There are thousands of these little seals, with about four hundred different signs. And nobody alive can read a single one.
+* show v full
+ZARA (plain; look=wall; std=theory): Then, from about 1900 BC, people drifted away from the big cities. It doesn't look like a war. The best guess is slower and sadder than that. The rains shifted, the rivers moved, and the farms followed the water.
+* hide
+ZARA (tender; look=cam): So I don't care for the word vanished. Cities end. People walk. Their great-great-grandchildren are very likely watching this, and wondering what's for tea.
+ZARA (dry; look=cam; act=hat): But somebody ran those drains. And I'd vote for them.

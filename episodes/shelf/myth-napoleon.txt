@@ -1,0 +1,21 @@
+kind: myth
+title: How short was Napoleon?
+source: Wikipedia: Napoleon | https://en.wikipedia.org/wiki/Napoleon
+source: Wikipedia: James Gillray | https://en.wikipedia.org/wiki/James_Gillray
+panel p = picture | wiki:Napoleon | Napoleon in his study | Jacques-Louis David, 1812
+panel c = picture | wiki:The Plumb-pudding in danger | The Plumb-pudding in Danger | James Gillray, 1805. Guess which one is Napoleon
+panel n = number | 5 ft 6 in | Napoleon, or near enough
+ZARA (warm; look=cam): How tall was Napoleon? Show me with your hand. Go on.
+* beat 1.4
+ZARA (dry; look=cam): Up a bit.
+* show p full
+ZARA (plain; look=wall; std=established): When he died, he was measured at five feet two. And there it is, says everybody, tiny. But that was in French feet. And a French inch was longer than an English one.
+* show n full
+ZARA (plain; look=wall; std=established): Do the sum properly, and he's about five foot six, or a touch more. Which, for a Frenchman of his day, was average. Possibly even a little over.
+* hide
+ZARA (plain; look=cam; act=count; std=established): So where did it come from? Partly his nickname. His soldiers called him the little corporal, which was fond, not a measurement. Partly his Imperial Guard, who had a height requirement and big furry hats, and stood next to him all day.
+* show c full
+ZARA (excited; look=wall; act=point; std=established): And mostly, this man. James Gillray, a cartoonist in London, who drew Napoleon as a furious little fellow in enormous boots. People couldn't get enough of it.
+* hide
+* beat .6
+ZARA (warm; look=cam; act=lean): He conquered half of Europe, and rewrote its laws. And he was beaten, for ever, by a man with a pencil.

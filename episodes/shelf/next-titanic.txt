@@ -1,0 +1,20 @@
+kind: next
+title: After the Titanic
+source: Wikipedia: Titanic | https://en.wikipedia.org/wiki/Titanic
+source: Wikipedia: International Ice Patrol | https://en.wikipedia.org/wiki/International_Ice_Patrol
+panel c = picture | wiki:RMS Carpathia | The Carpathia | She steamed through the ice, in the dark, to get there
+panel t = timeline | Afterwards | April 1912: The Titanic sinks | 1912: Inquiries in New York and London | January 1914: The first treaty for safety at sea | 1914: Ice patrols begin | 1985: The wreck is found
+panel n = number | 1,178 | Places in the lifeboats, for more than 2,200 people
+ZARA (plain; look=cam): You know how it ends. I'd like to tell you what happened next.
+* show c full
+ZARA (plain; look=wall; std=established): This ship, the Carpathia, heard the call by luck. Her wireless operator was just about to go to bed. The captain turned her round and went through the ice at full speed, in the dark. She took about three and a half hours to get there. She picked up just over seven hundred people.
+* hide
+ZARA (grave; look=cam; std=established): More than fifteen hundred had died.
+* show n full
+ZARA (plain; look=wall; std=established): And then people did the sums. There weren't enough lifeboats, and that was perfectly legal. The rules went by the weight of the ship, and they'd been written before anybody had built one that big.
+* show t full
+ZARA (plain; look=wall; std=established): So they changed the rules. Within two years, countries sat down together and wrote the first international treaty for safety at sea. A lifeboat place for everybody on board. Drills. Somebody listening to the wireless all day and all night.
+* hide
+ZARA (plain; look=cam; std=established): And ice patrols. Every season since, apart from the wars, they've watched the North Atlantic for icebergs. In all that time, no ship that's followed their warnings has been lost to one.
+* beat 1
+ZARA (tender; look=cam): Every year, near the anniversary, they lay a wreath on the water, at the place. I think that's right. We remember the ship for how she sank. But there are people alive today, who'll never know it, because of what we did afterwards.

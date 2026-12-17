@@ -1,0 +1,20 @@
+kind: first
+title: The first author we can name
+source: Wikipedia: Enheduanna | https://en.wikipedia.org/wiki/Enheduanna
+source: Penn Museum, the Disk of Enheduanna | https://www.penn.museum/collections/object/293415
+panel p = picture | wiki:Enheduanna | The disk of Enheduanna | Penn Museum, Philadelphia
+panel m = map | Ur and Akkad ~ About 2300 BC | view 45,33,16 | Ur @ 30.96,46.10 | Babylon @ 32.54,44.42
+ZARA (warm; look=cam): The World's First. I want you to guess the first author in history whose name we know.
+* beat 1.2
+ZARA (dry; look=cam): You've thought of a man with a beard. There's no shame in it.
+* show p full
+ZARA (grand; look=wall; act=point; std=established): This is her. The tall one in the middle, in the ruffled dress. Her name's Enheduanna. She lived around 2300 BC. That's about fifteen hundred years before Homer.
+* show m
+ZARA (plain; look=map; act=map; std=established): Her father was Sargon of Akkad, who conquered Sumer, and needed the Sumerians to put up with it. So he made his daughter high priestess of the moon god, here, at Ur. It was politics. And she turned out to be rather good at it.
+* hide
+ZARA (plain; look=cam; std=debated): Hymns to the temples carry her name. So does a blazing long poem to the goddess Inanna, where she says I, and tells us how she was thrown out of her own temple. The copies we have were made centuries after her, so scholars argue about how much is truly hers.
+ZARA (excited; look=cam; act=gesture; std=established): But the copies exist because schoolchildren had to write her out, five hundred years later. She was a set text!
+* beat .8
+ZARA (plain; look=cam; std=established): That disk was dug up at Ur in the 1920s. It had been smashed, on purpose, a very long time ago. Somebody wanted her forgotten.
+* beat 1
+ZARA (warm; look=cam; act=hat): Say it with me. Enheduanna. There. That's them told.

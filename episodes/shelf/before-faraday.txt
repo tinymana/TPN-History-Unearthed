@@ -1,0 +1,21 @@
+kind: before
+title: The bookbinder's boy
+source: Wikipedia: Michael Faraday | https://en.wikipedia.org/wiki/Michael_Faraday
+source: The Royal Institution | https://www.rigb.org/explore-science/explore/person/michael-faraday-1791-1867
+panel p = picture | wiki:Michael Faraday | Now you know | Painted by Thomas Phillips, 1842
+panel l = picture | wiki:Royal Institution | The Royal Institution | Albemarle Street, London
+ZARA (warm; look=cam; act=lean): Before They Were Famous. I won't tell you his name. See how long you last.
+ZARA (plain; look=cam; std=established): London, 1805. He's fourteen. He's a blacksmith's son, and the family's poor enough that he later remembered being given one loaf of bread and told to make it last a week. He'd had hardly any schooling. He gets a job with a bookbinder.
+ZARA (excited; look=cam; act=gesture; std=established): And here's where it goes wonderfully wrong, because he doesn't just bind the books. He reads them. Somebody brings in an encyclopedia to be mended, and he gets to the article on electricity, and that's that. That's the rest of his life.
+ZARA (plain; look=cam; std=established): He saves up for jars and wires. He's a bookbinder's apprentice for seven years, with a tiny laboratory, and nobody to talk to about it.
+* show l full
+ZARA (plain; look=wall; act=point; std=established): Then a customer gives him tickets to hear the most famous chemist in England, Humphry Davy, here at the Royal Institution. He sits up in the gallery and writes down everything. And then he does what he knows how to do. He binds it. Three hundred pages, in leather, and he sends it to Davy with a letter asking for a job.
+* hide
+* beat .8
+ZARA (warm; look=cam; std=established): Davy was kind about it, and said to stick with bookbinding. Then a few months later there was a fight in the laboratory, somebody was sacked, and Davy remembered the boy with the book.
+ZARA (plain; look=cam; std=established): He was hired in 1813, to wash bottles. And he stayed for the rest of his career. He discovered how to make electricity by moving a magnet. The motor, the generator, the transformer, all of it goes back to him.
+* show p full
+* beat 1.2
+ZARA (grand; look=wall): Michael Faraday.
+* hide
+ZARA (tender; look=cam): If there's a light on where you are, that's him. So if somebody brings you a book to mend, do have a look inside.

@@ -1,0 +1,19 @@
+kind: heroes
+title: Wash your hands
+source: Wikipedia: Ignaz Semmelweis | https://en.wikipedia.org/wiki/Ignaz_Semmelweis
+source: US National Library of Medicine | https://www.nlm.nih.gov/
+panel p = picture | wiki:Ignaz Semmelweis | Ignaz Semmelweis | Vienna, 1840s
+panel n = compare | First clinic v Second clinic | Who delivered the babies: Doctors and students / Midwives | Deaths, 1841 to 1846: About 1 in 10 / About 1 in 25
+ZARA (plain; look=cam): Vienna, the 1840s. The general hospital had two maternity clinics, and women begged, on their knees, not to be put in the first one.
+* show n full
+ZARA (plain; look=wall; std=established): Because they knew. In the first clinic, run by doctors, about one mother in ten died of fever. In the second, run by midwives, it was far fewer. Same building. Same food. Same beds.
+* show p full
+ZARA (plain; look=wall; act=point; std=established): This man couldn't bear it. Ignaz Semmelweis. He checked everything. He even checked whether it was the priest walking through with a bell.
+* hide
+ZARA (grave; look=cam; std=established): Then a friend of his cut his finger during a post-mortem, and died, of what looked like the very same fever. And Semmelweis understood. The doctors were coming up to the maternity ward straight from the dissecting room. They were carrying death in on their hands.
+* beat 1.2
+ZARA (plain; look=cam; std=established): He had no word for germs. Nobody did yet. But in 1847 he made everybody wash in chlorinated lime. And within months, the deaths in that clinic fell from nearly one in five, at the worst, to around one or two in a hundred.
+ZARA (stern; look=cam; std=established): You'd think they'd have thrown him a party. But he was telling the finest doctors in Europe that they'd been killing their patients, and a good many of them would rather not hear it.
+ZARA (grave; look=cam; std=established): He lost his post. He got angrier, and then he got ill. He died in an asylum in 1865, aged forty-seven.
+* beat 1.2
+ZARA (tender; look=cam): He was right. It took about twenty years, and it took Pasteur and Lister, and it was too late for him. But every time you wash your hands, you're agreeing with him.

@@ -1,0 +1,22 @@
+kind: deaths
+title: The playwright and the tortoise
+source: Wikipedia: Aeschylus | https://en.wikipedia.org/wiki/Aeschylus
+source: Wikipedia: Bearded vulture | https://en.wikipedia.org/wiki/Bearded_vulture
+panel p = picture | wiki:Aeschylus | Aeschylus | The father of tragedy
+panel b = picture | wiki:Bearded vulture | The bearded vulture | It really does drop things
+ZARA (warm; look=cam): This is the story of a great man, a bird, and a tortoise. And I'll tell you now, it goes worst for the tortoise.
+* show p full
+ZARA (plain; look=wall; std=established): Aeschylus. He's called the father of tragedy. He wrote perhaps eighty plays, and seven of them survive. He died in Sicily, in the 450s BC, when he was getting on for seventy.
+* hide
+ZARA (whisper; look=cam; act=lean; std=legend): And the story goes that an oracle had told him something would fall on him and kill him. So he stayed outdoors. Clear blue sky. Nothing above him at all.
+* beat 1.2
+ZARA (plain; look=cam; std=legend): And an eagle came over, carrying a tortoise, looking for a nice hard rock to crack it on. And he was bald.
+* beat 1.8
+ZARA (dry; look=cam): I'm so sorry.
+* show b full
+ZARA (plain; look=wall; act=point; std=established): Now, there is a bird that does this. The bearded vulture. It lives on bones, and it drops them on rocks to break them open, and it'll do tortoises too. So it isn't impossible.
+* hide
+ZARA (plain; look=cam; std=legend): But the writers who tell us this lived around four or five hundred years later, and they loved a neat ending. Nearly everyone thinks somebody made it up. Possibly a comedian.
+* beat .8
+ZARA (tender; look=cam; std=established): Here's what I like better. There's an epitaph that the ancients said he wrote for himself. It says that he fought at Marathon. It doesn't mention the plays.
+ZARA (warm; look=cam): The greatest writer of his time, and what he wanted you to know was that he'd turned up when his city needed him. I think we can let him have that. And leave out the tortoise.

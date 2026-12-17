@@ -1,0 +1,24 @@
+kind: butterfly
+title: The volcano that wrote Frankenstein
+source: Wikipedia: 1815 eruption of Mount Tambora | https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
+source: Wikipedia: Year Without a Summer | https://en.wikipedia.org/wiki/Year_Without_a_Summer
+panel m = map | From Tambora to Geneva | view 62,20,190 | Tambora @ -8.25,118.0 | Geneva @ 46.2,6.15 | route: -8.25,118.0 > 8,95 > 25,60 > 38,30 > 46.2,6.15
+panel c = picture | wiki:Mount Tambora | The crater of Tambora | Sumbawa, Indonesia
+panel f = picture | wiki:Frankenstein | Frankenstein | From the 1831 edition
+ZARA (plain; look=cam; act=lean): The Butterfly Effect. Small thing, large consequence. Except that this one starts with a very large thing.
+* sfx boom
+* show c full
+ZARA (grave; look=wall; std=established): In April 1815, on the island of Sumbawa, a volcano called Tambora blew itself apart. It was the biggest eruption in recorded history. It lost about a third of its height. Tens of thousands of people on the islands died, from the blast, and from the hunger that came after it.
+* show m
+ZARA (plain; look=map; act=map; std=established): It threw so much ash and sulphur into the sky that it dimmed the sun, all over the world. And the next year, the summer didn't come. There was snow in New England in June. Harvests failed across Europe. People ate what they could find.
+* hide
+ZARA (plain; look=cam; std=established): And by Lake Geneva, some young English people on holiday found that it would not stop raining. One of them was Lord Byron. They were stuck indoors. They read ghost stories. And Byron said, let's each write one.
+* beat 1
+ZARA (whisper; look=cam; std=established): Mary Godwin was eighteen. She'd soon be Mary Shelley. She couldn't think of anything, for days. And then one night, she could.
+* show f full
+* beat 1
+ZARA (grand; look=wall; std=established): Frankenstein. Another guest, John Polidori, wrote The Vampyre, the great-grandfather of every vampire since. One wet holiday.
+* hide
+ZARA (plain; look=cam; std=theory): And in Germany, oats were so dear that people couldn't feed their horses. Some historians think that's why a baron called Drais built a wooden thing with two wheels, that you pushed along with your feet. Others think he'd have done it anyway. But it's the grandmother of the bicycle.
+* beat .8
+ZARA (tender; look=cam): A mountain falls on one side of the world, and on the other, a girl can't go out, and picks up a pen. We're all so much closer together than we think.

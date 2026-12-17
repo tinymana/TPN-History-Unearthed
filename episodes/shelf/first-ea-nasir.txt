@@ -1,0 +1,23 @@
+kind: first
+title: The oldest customer complaint
+source: Wikipedia: Complaint tablet to Ea-nāṣir | https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir
+source: The British Museum, 1953,0411.71 | https://www.britishmuseum.org/collection/object/W_1953-0411-71
+panel p = picture | wiki:Complaint tablet to Ea-nāṣir | A letter to Ea-nasir | Clay tablet, about 1750 BC, from Ur
+panel m = map | The city of Ur ~ Southern Iraq today | view 46,32,24 | Ur @ 30.96,46.10 | Babylon @ 32.54,44.42
+ZARA (warm; look=cam; act=lean): The World's First. Or the first we know of, which is as good as it gets in my job.
+ZARA (grand; look=cam): Today, the world's oldest surviving customer complaint.
+* show p full
+* beat .8
+ZARA (plain; look=wall; act=point; std=established): This is a letter. It's clay, it would fit in your hand, and it was written nearly four thousand years ago in the city of Ur. It's from a man called Nanni, to a copper merchant called Ea-nasir. And Nanni is absolutely livid.
+* show m
+ZARA (plain; look=map; act=map; std=established): Copper came up the Gulf by boat, and Ea-nasir's job was to sell it on. Nanni paid him. Nanni sent a messenger to collect. And the copper, Nanni says, was rubbish.
+* hide
+ZARA (excited; look=cam; act=count; std=established): So he lists it all. The ingots weren't good. The messenger was treated with contempt, and had to go home empty-handed, through enemy territory. From now on, says Nanni, he'll inspect every ingot himself. In his own yard.
+* beat 1
+ZARA (disbelief; look=cam): You've written that email. I've written that email.
+ZARA (plain; look=wall; std=established): Now. Archaeologists found this in the ruins of a house in Ur, and it wasn't alone. There were other letters there, from other people. Also about the copper.
+* beat 1.2
+ZARA (whisper; look=cam; act=lean; std=debated): Was it his house? It's a very good guess, though it's still a guess. But if it was, then he kept them.
+ZARA (laugh; look=cam; act=laugh): He kept his bad reviews!
+* beat .6
+ZARA (tender; look=cam): Kings built ziggurats so they'd be remembered for ever. And the man from Ur that everybody can name is the one who wouldn't give a refund.

@@ -1,0 +1,24 @@
+kind: mistakes
+title: The army that fought the birds
+source: Wikipedia: Emu War | https://en.wikipedia.org/wiki/Emu_War
+source: National Museum of Australia | https://www.nma.gov.au/
+panel p = picture | wiki:Emu | The opposition | Up to 30 miles an hour
+panel m = map | Campion, Western Australia | view 130,-27,52 | Campion @ -30.8,118.7 | Perth @ -31.95,115.86
+panel c = card | The Emu War, 1932 | Army: One major, two gunners, two machine guns | Emus: About 20,000 | Ammunition: 10,000 rounds | Result: See emus
+ZARA (stern; look=cam): In 1932, the Australian army went to war against some large birds.
+* beat 1.2
+ZARA (dry; look=cam): I'd like it noted that I'm being completely serious.
+* show m
+ZARA (plain; look=map; act=map; std=established): This is wheat country, in Western Australia. After the First World War, the government had settled veterans here to farm. Then the price of wheat collapsed. And then, on top of everything, about twenty thousand emus arrived for lunch.
+* show c full
+ZARA (plain; look=wall; std=established): The farmers were old soldiers, so they asked for machine guns. And the minister said yes. They sent Major Meredith, two men, two Lewis guns, and ten thousand rounds.
+* show p full
+ZARA (excited; look=wall; std=established): The emus scattered. They split into small groups, and they ran in every direction. The gun jammed. The soldiers fixed a gun to a truck, and the truck couldn't keep up, and the ride was so bumpy that nobody could aim.
+* hide
+ZARA (disbelief; look=cam; std=established): One observer said every mob seemed to have its own leader, a great tall bird who kept watch while the others ate, and warned them when the army was coming.
+* beat .8
+ZARA (warm; look=cam): They had a sentry!
+ZARA (plain; look=cam; std=established): After about a week the army withdrew. They had another go later, and did rather better. But the emus carried on, and in the end what worked was a bounty, and then a good long fence.
+ZARA (tender; look=cam): It's funny, and it's also a story about farmers who'd survived a war, and then got sent two men and a gun when what they needed was help.
+* beat .8
+ZARA (dry; look=cam; act=hat): No treaty was ever signed. So, technically, do keep an eye out.

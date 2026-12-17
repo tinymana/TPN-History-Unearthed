@@ -1,0 +1,17 @@
+kind: sixty
+title: The printing press
+source: Wikipedia: Printing press | https://en.wikipedia.org/wiki/Printing_press
+source: Wikipedia: Jikji | https://en.wikipedia.org/wiki/Jikji
+panel t = timeline | Who got there when | 868: The Diamond Sutra, printed in China | 1040s: Bi Sheng makes movable type | 1377: Jikji, in Korea, in metal type | about 1450: Gutenberg, in Mainz
+panel p = picture | wiki:Gutenberg Bible | The Gutenberg Bible | Mainz, 1450s
+* sfx clock
+ZARA (excited; look=cam; act=chop): Sixty seconds. Printing. Off we go.
+* show t full
+ZARA (excited; look=wall; std=established): China's printing whole pages from carved blocks by the eight hundreds. In the 1040s, Bi Sheng makes movable type, out of baked clay. In Korea, in 1377, they print a book with metal type. It's called Jikji, and it's still with us.
+* show p full
+ZARA (plain; look=wall; std=established): And around 1450, in Mainz, a goldsmith called Johannes Gutenberg puts it all together his own way. Metal letters, oily ink, and a press a bit like the ones for wine.
+* hide
+ZARA (excited; look=cam; act=gesture; std=established): It's fast! By 1500 there are millions of printed books in Europe. Prices fall. People learn to read. Ideas get out, and nobody can get them back in.
+ZARA (plain; look=cam; std=established): And Gutenberg? He'd borrowed the money. His backer sued him, won, and took the press.
+* sfx chime
+ZARA (warm; look=cam): Time. He changed the world, and he didn't put his name on a single book.

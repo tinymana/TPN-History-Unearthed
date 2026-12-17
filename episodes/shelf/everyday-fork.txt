@@ -1,0 +1,21 @@
+kind: everyday
+title: The scandal of the fork
+source: Wikipedia: Fork | https://en.wikipedia.org/wiki/Fork
+source: Wikipedia: Coryat's Crudities | https://en.wikipedia.org/wiki/Coryat%27s_Crudities
+panel p = picture | wiki:Fork | The fork | Surprisingly controversial
+panel c = picture | wiki:Thomas Coryat | Thomas Coryat | Traveller, writer, fork man
+ZARA (warm; look=cam): The History of Everyday Things. And today, this.
+* show p full
+* beat .8
+ZARA (grand; look=wall): The fork. Shocking, isn't it?
+* hide
+ZARA (plain; look=cam; std=established): Well, it was. Knives are ancient. Spoons are ancient. Big forks for lifting meat out of a pot, those are ancient too. But a little fork, of your own, to put food in your mouth? For centuries, most of Europe thought that was absurd. You've got fingers. God gave you five on each hand.
+ZARA (plain; look=cam; act=lean; std=legend): The story goes that a Byzantine princess married into Venice about a thousand years ago, and brought her own golden forks. The clergy were horrified. And when she died young, somebody wrote that it served her right.
+ZARA (dry; look=cam; std=debated): There's some muddle over which princess, and the writer had an axe to grind. But a man really was that cross about cutlery.
+* show c full
+ZARA (plain; look=wall; act=point; std=established): Italy took to them, though, partly because of pasta. And in 1608 this Englishman went there for a long walk. Thomas Coryat. He came home with a fork, he wrote about it in a book in 1611, and he used it at dinner.
+* hide
+ZARA (laugh; look=cam; act=laugh; std=established): His friends laughed at him! They gave him a nickname, in Latin. Furcifer. Which means fork-bearer, and also means rascal.
+* beat .6
+ZARA (plain; look=cam; std=established): It took another hundred years or so to catch on properly in England. In America, longer.
+ZARA (warm; look=cam): So at your next meal, pick it up, and hold it in the light for a second. You, you outrageous, perfumed, godless modern thing.

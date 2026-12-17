@@ -1,0 +1,21 @@
+kind: deaths
+title: Too polite to leave the table
+source: Wikipedia: Tycho Brahe | https://en.wikipedia.org/wiki/Tycho_Brahe
+source: Wikipedia: Johannes Kepler | https://en.wikipedia.org/wiki/Johannes_Kepler
+panel p = picture | wiki:Tycho Brahe | Tycho Brahe | The moustache isn't the interesting part
+panel v = verdict | What killed Tycho? | Established: He fell ill after a banquet, and died eleven days later | Established: Tests in 2012 found no sign of poisoning | Theory: A burst bladder, or a failure of the kidneys | Legend: Murder, by a jealous assistant
+ZARA (plain; look=cam): History's Strangest Deaths. We try to be kind here. But he does not make it easy.
+* show p full
+ZARA (warm; look=wall; act=point; std=established): Tycho Brahe, the greatest astronomer of his age, and he did it before there were telescopes. He had his own island. He'd lost part of his nose in a duel, when he was a student, and the quarrel was about mathematics, or so they say. He wore a metal one, stuck on with paste.
+ZARA (disbelief; look=cam; std=legend): And he's said to have kept a tame elk, which went to a party, drank a lot of beer, fell down the stairs, and died. I'm only telling you what was written down.
+* hide
+ZARA (plain; look=cam; std=established): So. October 1601, in Prague. Tycho's at a banquet. And he needs to be excused. And he thinks it would be rude to leave before his host.
+* beat 1.6
+ZARA (grave; look=cam; std=established): He stayed. And when he got home, he couldn't go at all. He died eleven days later. He was fifty-four.
+* show v full
+ZARA (plain; look=wall; std=established): For years people said it was poison. Mercury. Some pointed at his assistant, Johannes Kepler, who got hold of all his notes. So in 2010 they opened the tomb and tested him. It wasn't mercury. And his nose, by the way, was brass.
+* hide
+ZARA (plain; look=cam; std=established): Kepler did keep the notes. And with them he worked out how the planets really move. So Tycho measured the heavens, and Kepler understood them, and it took both.
+* beat .8
+ZARA (tender; look=cam): On his last night he kept saying the same thing, over and over. He hoped he hadn't lived in vain. He hadn't.
+ZARA (dry; look=cam; act=lean): Now. If you need to leave the room, leave the room.

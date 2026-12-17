@@ -1,0 +1,84 @@
+kind: feature
+title: Twenty-eight men and a lifeboat
+source: Wikipedia: Imperial Trans-Antarctic Expedition | https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition
+source: Wikipedia: Voyage of the James Caird | https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird
+source: Falklands Maritime Heritage Trust, Endurance22 | https://endurance22.org/
+gag: tea
+panel ship = picture | wiki:Endurance (1912 ship) | The Endurance, in the ice | Photographed by Frank Hurley, 1915
+panel man = picture | wiki:Ernest Shackleton | Sir Ernest Shackleton | His men called him the Boss
+panel boat = picture | wiki:Voyage of the James Caird | Launching the James Caird | Elephant Island, 24 April 1916
+panel isl = picture | wiki:Elephant Island | Elephant Island | Rock, ice, wind, and not one elephant
+panel pardo = picture | wiki:Luis Pardo | Luis Pardo | Captain of the Yelcho, Chilean Navy
+panel m1 = map | The plan, and the drift ~ 1914 to 1916 | view -42,-65,62 | South Georgia @ -54.28,-36.5 | Stuck in the ice @ -76.5,-31.5 | Elephant Island @ -61.1,-55.1 | route: -54.28,-36.5 > -63,-24 > -70,-25 > -76.5,-31.5 > -72,-45 > -68.6,-52.3 > -62,-54 > -61.1,-55.1
+panel m2 = map | Eight hundred miles ~ April and May 1916 | view -47,-57.5,30 | Elephant Island @ -61.1,-55.1 | South Georgia @ -54.28,-36.9 | route: -61.1,-55.1 > -58.5,-53 > -56.5,-47 > -55,-41 > -54.15,-37.4
+panel t = timeline | Keeping count | Dec 1914: They leave South Georgia | Jan 1915: The ice closes | Nov 1915: The ship sinks | Apr 1916: Elephant Island | Aug 1916: Everybody home
+panel n = number | 800 miles | In an open boat, in the worst sea in the world
+panel n2 = number | 3,008 m | How deep she lies. Found in March 2022
+ZARA (warm; look=cam; act=papers): Settle in, explorers. Put the kettle on. This is a long one, and it's one of the great ones.
+ZARA (plain; look=cam; act=lean): And I'm going to tell you the ending first. They fail. They fail at every single thing they set out to do. Keep that in your pocket.
+* show man full
+ZARA (plain; look=wall; std=established): This is Ernest Shackleton. In 1914 he was forty. The South Pole had already been reached, so he'd thought of something harder. He was going to walk right across Antarctica, from one side to the other.
+ZARA (dry; look=cam; std=legend): You may have seen the advertisement. Men wanted for hazardous journey, small wages, bitter cold, safe return doubtful. Wonderful. People have hunted through the old newspapers for it for years, and nobody's ever found it. It was very probably made up.
+* hide
+ZARA (plain; look=cam; std=established): But the men were real. Twenty-eight of them, in the end, including one who'd hidden in a locker. Sixty-nine dogs. And the carpenter's cat, who was called Mrs. Chippy, and who was a boy.
+* show m1
+ZARA (plain; look=map; act=map; std=established): They left South Georgia on the fifth of December, 1914, and sailed south. Within days they were in the pack ice, pushing along the gaps. And in January, about a day's sail from where they meant to land, the wind blew hard from the north, the ice packed together, and then it froze.
+* beat 1
+ZARA (whisper; look=map; std=established): And that was it. The ship never moved under her own power again.
+* show ship full
+* sfx wind
+ZARA (plain; look=wall; std=established): One of the crew said it was like an almond in a piece of toffee. They were stuck there for ten months. All through the dark. The sun went down in May, and didn't come back until the end of July. They played football on the ice. They put on plays. They raced the dogs, and bet chocolate on it.
+* hide
+ZARA (plain; look=cam; std=established): And all that time, the ice was squeezing. You could hear it. The timbers would groan, and bang, and then go quiet. In October she began to break. Shackleton got everybody off, and all the stores, and they camped on the floating ice and watched her go.
+* beat 1.2
+ZARA (grave; look=cam; std=established): In November 1915, she went under. He turned to the men, and he said, more or less, ship and stores have gone, so now we'll go home.
+* beat 1.6
+ZARA (disbelief; look=cam; act=wonder): Home! They were standing on a bit of frozen sea. Nobody in the world knew where they were. Nobody was even looking.
+* show t full
+ZARA (plain; look=wall; std=established): They tried to drag the boats, and they couldn't. So they camped, and waited, and let the ice carry them north. Five months, living on seal and penguin. The floe got smaller. One night it split right underneath a tent.
+* hide
+ZARA (grave; look=cam; std=established): I should say this plainly. There was nothing to feed the dogs. And before that, when they first left the ship, he'd had the cat shot. The carpenter never forgave him. I don't think he was wrong not to.
+* beat 1
+ZARA (plain; look=cam; std=established): In April, the ice broke up, and they took to the boats. Three of them, open ones. Seven days. Soaked, frozen, no sleep. And then, land.
+* show isl full
+ZARA (plain; look=wall; std=established): Elephant Island. It was the first time they'd stood on solid ground for four hundred and ninety-seven days. Some of them laughed, and ran about, and picked up handfuls of stones and let them trickle through their fingers.
+* hide
+ZARA (stern; look=cam; std=established): And it was no good at all. No ship ever passed there. Nobody would come. So somebody had to go.
+* show m2
+ZARA (plain; look=map; act=map; std=established): There was help on South Georgia. The whaling stations. It was eight hundred miles away, across the Southern Ocean, with winter coming. And they had a boat about twenty-two feet long, called the James Caird.
+* show boat full
+* sfx sting
+ZARA (grand; look=wall; std=established): This is the actual moment. Six men. The carpenter had built up the sides with bits of packing case, and stretched canvas over the top, and painted the seams with seal's blood.
+* show n full
+ZARA (plain; look=wall; std=established): Sixteen days. The waves came over them, and it froze, and they had to crawl out along the deck and chip the ice off before it turned them over. Everything was wet, all the time.
+* hide
+ZARA (excited; look=cam; act=gesture; std=established): And the navigator, Frank Worsley, had to find one small island in all that water. With a sextant. For which you have to see the sun. He saw it four times.
+* beat 1
+ZARA (whisper; look=cam; act=lean; std=established): Four. And if he missed, there was nothing after it. Just ocean.
+* beat 1.2
+ZARA (warm; look=cam; std=established): He didn't miss.
+* beat .8
+ZARA (plain; look=cam; std=established): But they came ashore on the wrong side. The whaling stations were over the mountains, and nobody had ever crossed them. There wasn't a map. Two of the men were too ill to move. The boat was finished. So three of them walked. Shackleton, Worsley, and a huge, quiet Irishman called Tom Crean.
+ZARA (plain; look=cam; std=established): They put screws through the soles of their boots. They had fifty feet of rope, and a carpenter's tool for an ice axe. At one point they were stuck high up with the fog coming in, and dark falling, and they'd freeze if they stayed. So they sat down, one behind the other, held on tight, and slid.
+* beat .8
+ZARA (laugh; look=cam; act=laugh): Into the dark! Not knowing what was at the bottom!
+ZARA (plain; look=cam; std=established): Thirty-six hours, without stopping to sleep. Shackleton let the other two close their eyes for five minutes, and then woke them up, and told them they'd had half an hour.
+* sfx chime
+ZARA (tender; look=cam; std=established): And then, in the morning, very faint, they heard a steam whistle. It was the whaling station, calling people to work. It was the first sound from the outside world in seventeen months.
+* beat 1.4
+ZARA (plain; look=cam; std=established): They walked in, filthy, with their hair down to their shoulders, and two small boys took one look at them, and ran away. The manager came to the door, and didn't know him. And he said, my name is Shackleton.
+* show pardo full
+ZARA (plain; look=wall; act=point; std=established): But there were still twenty-two men under two upturned boats on Elephant Island. He tried to reach them, and the ice stopped him. He tried again. And again. Three ships. And then Chile lent him a little steam tug called the Yelcho, with this man in command, Luis Pardo. It wasn't built for ice at all.
+* hide
+ZARA (plain; look=cam; std=established): On the thirtieth of August, 1916, they got through. Shackleton stood in the bow, counting the figures on the beach.
+* beat 1.4
+ZARA (warm; look=cam; std=established): And he shouted, are you all well? And back came the answer. All safe, all well!
+* beat 1.2
+ZARA (tender; look=cam; std=established): Every one of them. Twenty-eight men went into the ice, and twenty-eight came out.
+ZARA (grave; look=cam; std=established): On the other side of the continent, another party had been laying stores for him, for a crossing that never came. Three of those men died. They mustn't be left out. They did their job perfectly, and nobody ever needed it.
+* show n2 full
+ZARA (plain; look=wall; std=established): In March 2022, a search team found the Endurance, at the bottom of the Weddell Sea. She's upright. The paint's still on. You can read her name across the stern.
+* hide
+ZARA (plain; look=cam; act=lean): So I told you. They failed at everything they set out to do. Nobody crossed anything. And nobody remembers it as a failure. Because halfway through, he changed what winning was.
+* beat 1
+ZARA (warm; look=cam; act=hat): Right. My tea's stone cold. It's the least I could do, really.

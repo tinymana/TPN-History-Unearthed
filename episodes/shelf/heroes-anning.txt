@@ -1,0 +1,22 @@
+kind: heroes
+title: The fossil hunter of Lyme Regis
+source: Wikipedia: Mary Anning | https://en.wikipedia.org/wiki/Mary_Anning
+source: Natural History Museum, London | https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html
+panel p = picture | wiki:Mary Anning | Mary Anning, and her dog Tray | Painted before 1842
+panel f = picture | wiki:Plesiosaurus | A plesiosaur | She found the first complete one, in 1823
+panel m = map | Lyme Regis ~ England's south coast | view -2.9,51.2,7 | Lyme Regis @ 50.73,-2.94 | London @ 51.51,-0.13
+ZARA (warm; look=cam): Let me introduce you to somebody. You'll like her.
+* show p full
+ZARA (plain; look=wall; act=point; std=established): This is Mary Anning. Born in 1799, in Lyme Regis, to a family with no money at all. When she was a baby, lightning struck the tree she was being held under. Three people died. She didn't.
+* show m
+ZARA (plain; look=map; act=map; std=established): Lyme Regis has cliffs, and the cliffs fall down, particularly in winter, particularly on you. And in the rock there are curiosities. The Annings sold them to holidaymakers.
+* hide
+ZARA (excited; look=cam; act=gesture; std=established): When Mary was about twelve, she and her brother found a skull, and then she found the rest of it. A creature more than fifteen feet long. It was an ichthyosaur. Hardly anybody even knew there had been such things.
+* show f full
+ZARA (grand; look=wall; std=established): Then in 1823, this. The first complete plesiosaur. A neck so long that a great expert in Paris thought it must be a fake. He looked again. It wasn't. He had to say so.
+* hide
+ZARA (plain; look=cam; std=established): She taught herself anatomy. She copied out scientific papers by hand. Gentlemen came from all over Europe to be taken along the beach by her, and then they went home and wrote it all up, and quite often they forgot to mention who'd found it.
+ZARA (stern; look=cam; std=established): The Geological Society of London didn't let women join. They didn't even let them in to listen.
+* beat 1
+ZARA (tender; look=cam; std=established): Her dog, Tray, went with her everywhere, and sat by her finds to mark the place. In 1833 a landslide killed him. It missed her by a few feet. She went back out the next season.
+ZARA (warm; look=cam; act=lean): She died in 1847. She was only forty-seven. And if you've ever stood in a museum, under something enormous, with your mouth open, that's partly her. So now you know who to thank.

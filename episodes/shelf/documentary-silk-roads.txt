@@ -1,0 +1,111 @@
+kind: documentary
+title: The Silk Roads
+source: Wikipedia: Silk Road | https://en.wikipedia.org/wiki/Silk_Road
+source: UNESCO, About the Silk Roads | https://en.unesco.org/silkroad/about-silk-roads
+source: International Dunhuang Programme, The British Library | https://idp.bl.uk/
+source: Wikipedia: Zhang Qian | https://en.wikipedia.org/wiki/Zhang_Qian
+source: Wikipedia: Sogdia | https://en.wikipedia.org/wiki/Sogdia
+panel world = map | The Silk Roads ~ Two thousand years ago | view 70,34,112 | Chang'an @ 34.27,108.95 | Dunhuang @ 40.14,94.66 | Samarkand @ 39.65,66.96 | Palmyra @ 34.55,38.27 | Antioch @ 36.2,36.16 | Rome @ 41.9,12.5 | route: 34.27,108.95 > 38.9,100.4 > 40.14,94.66 > 41.7,82.9 > 39.47,75.99 > 39.65,66.96 > 37.6,61.8 > 35.7,51.4 > 33.3,44.4 > 34.55,38.27 > 36.2,36.16 > 41.9,12.5
+panel zq = map | Zhang Qian's long way round ~ 138 to 125 BC | view 90,38,56 | Chang'an @ 34.27,108.95 | Captured @ 41.5,103 | Ferghana @ 40.4,71.8 | Bactria @ 36.76,66.9 | route: 34.27,108.95 > 37.5,104 > 41.5,103 > 42.5,88 > 40.4,71.8 > 36.76,66.9 > 37.1,79.9 > 38,90 > 34.27,108.95
+panel sea = map | The sea roads ~ On the monsoon | view 78,15,104 | Guangzhou @ 23.13,113.26 | Malacca @ 2.19,102.25 | Calicut @ 11.25,75.78 | Muscat @ 23.6,58.4 | Kilwa @ -8.96,39.5 | route: 23.13,113.26 > 10,109.5 > 1.3,104 > 5.6,95 > 6,80 > 11.25,75.78 > 17,65 > 23.6,58.4 > 12,51.5 > -8.96,39.5
+panel silk = picture | wiki:Silk | Silk | One cocoon can be more than half a mile of thread
+panel zqp = picture | wiki:Zhang Qian | Zhang Qian sets out | Wall painting at Dunhuang, 600s to 700s
+panel sog = picture | wiki:Sogdia | Sogdians at a banquet | Wall painting from Panjakent
+panel cave = picture | wiki:Mogao Caves | The Mogao Caves | Near Dunhuang, at the edge of the desert
+panel dia = picture | wiki:Diamond Sutra | The Diamond Sutra | Printed in 868. Found at Dunhuang
+panel sam = picture | wiki:Samarkand | Samarkand | Where everybody met
+panel pap = picture | wiki:Papermaking | Making paper | The idea that travelled furthest
+panel pl = picture | wiki:Black Death | The Black Death | 1346 to 1353
+panel t = timeline | Sixteen hundred years of traffic | 138 BC: Zhang Qian sets out | about AD 100: Silk in Rome, Buddhism going east | 700s: The Sogdians are everywhere | 1200s: The Mongols hold the whole road | 1340s: Plague | 1498: Da Gama sails to India
+panel c = card | What went along it | West: Silk, paper, porcelain, rhubarb, peaches | East: Horses, glass, grapes, wool, silver | Both ways: Religions, songs, recipes, games, diseases
+panel v = verdict | What do we actually know? | Established: Goods and ideas crossed all of Asia for centuries | Established: Hardly anybody made the whole journey | Debated: How much of it was trade, and how much was armies and gifts | Established: Nobody at the time called it the Silk Road
+ZARA (warm; look=cam; act=papers): Good. You've come for the long one. This is a History Unearthed Special, so get comfortable. We're going to walk across Asia.
+* sfx page
+ZARA (plain; look=cam; act=lean; std=established): I want to start with a letter. It was written about seventeen hundred years ago, on paper, and folded up small, and it never arrived. It was found in 1907, with a few others, in the ruins of a watchtower in the desert, in the far west of China.
+ZARA (plain; look=cam; std=established): It's from a woman called Miwnay. Her husband had brought her to a town on the edge of that desert, and left on business, and hadn't come back. She had no money, and a little girl. She'd asked everybody for help to get home. And she writes to him, and she's furious. She tells him she'd rather be a dog's wife, or a pig's, than his.
+* beat 1.4
+ZARA (tender; look=cam): We don't know if she ever got home. The letter was in a lost mailbag.
+ZARA (plain; look=cam): But I wanted you to meet her before the camels turn up. Because this is usually a story about silk. And it was always a story about people, a long way from home.
+* show world
+ZARA (grand; look=map; act=map; std=established): So. Here it is. From Chang'an, in China, across the deserts and the mountains, to the Mediterranean. Four thousand miles. Not one road. Dozens, all tangled together, shifting whenever there was a war or a dry well.
+ZARA (plain; look=map; std=established): And nobody who walked on it ever called it the Silk Road. That name was made popular by a German geographer, in 1877. If you'd asked a trader, he'd have said, this is the road to the next town.
+* hide
+* sfx page
+ZARA (grand; look=cam): Chapter one. The man who came back.
+* show zqp full
+ZARA (plain; look=wall; act=point; std=established): In 138 BC, the emperor of China had a problem in the north, and the problem was called the Xiongnu. They were horsemen, and they were very good at it. The emperor had heard there were people out west who hated them too. So he asked for somebody to go and find them. And a young officer put up his hand. His name was Zhang Qian.
+* show zq
+ZARA (excited; look=map; act=map; std=established): He took about a hundred men. And he was captured almost at once. By the Xiongnu. They kept him for ten years. They gave him a wife. He had a son. And then one day he saw his chance, and he escaped. And did he go home?
+* beat 1
+ZARA (warm; look=map; std=established): He went on! He still had the job to do! He got all the way to Ferghana, and Bactria, in what's now Uzbekistan and Afghanistan. He found the people he'd been sent to find. And they said, oh, that's very kind, but we've got some lovely farms now. We'd rather not have a war.
+* hide
+ZARA (plain; look=cam; std=established): So he turned round. And he got captured again. He was finally home after thirteen years. Of the hundred men who'd set out, there were two left. Him, and a guide called Ganfu.
+ZARA (plain; look=cam; act=gesture; std=established): As a mission, it was a disaster. But he sat down and told the emperor what he'd seen. Great cities. Wine made from grapes. Horses so fine that they were said to sweat blood. And in a market in Bactria, thousands of miles from home, he'd seen cloth and bamboo from China. He asked how it had got there. They told him, oh, from India.
+* beat .8
+ZARA (whisper; look=cam; act=lean): You see? The trade was there before the road was. It always is.
+* sfx page
+ZARA (grand; look=cam): Chapter two. The thread.
+* show silk full
+ZARA (plain; look=wall; std=established): Now, silk. It comes out of a caterpillar. Each one spins a cocoon, out of one single thread that can be more than half a mile long. The Chinese had been unwinding them for thousands of years, and they'd very much rather nobody else found out how.
+ZARA (plain; look=wall; std=established): And it was perfect. It's light. It's strong. It doesn't rot easily. You can fold a fortune up and put it on a camel. At the army posts in the desert, they often paid the soldiers in it. It wasn't like money. It was money.
+* hide
+ZARA (excited; look=cam; act=gesture; std=established): And at the other end, Rome went mad for it. The Romans weren't sure what it was. The poet Virgil thought it was combed off the leaves of trees. Serious old senators complained that their wives were wearing clothes you could see through, and that all the empire's money was going east. Pliny even put a figure on it.
+ZARA (dry; look=cam; std=debated): Historians aren't sure we should trust his arithmetic. He was in a temper.
+* show c full
+ZARA (plain; look=wall; std=established): But it wasn't only silk, and it wasn't only one way. Horses and glass and grapes went east. Paper and porcelain and peaches went west. And hardly anybody went the whole distance. A bale went from hand to hand to hand, from one market to the next. Each person knew the next person. Nobody could see both ends.
+* hide
+* sfx page
+ZARA (grand; look=cam): Chapter three. The people in the middle.
+* show sog full
+ZARA (plain; look=wall; act=point; std=established): I'd like you to meet the Sogdians. Hardly anyone has heard of them, and for centuries they more or less ran the whole thing. They came from the cities round Samarkand. That's them, at a party. Look at the clothes!
+ZARA (plain; look=wall; std=established): Miwnay was Sogdian. So was the lost mailbag. They had families in every town from there to China. They translated. They lent money. If you were a Chinese monk, and you needed a camel, and somebody who could talk to the people over the next hill, you went and found a Sogdian.
+* show sam full
+ZARA (warm; look=wall; std=established): A Chinese history says that when a Sogdian baby was born, they put honey on its tongue, and glue in its palm. The honey was so it would speak sweetly. And the glue was so that money would stick.
+* hide
+ZARA (laugh; look=cam; act=laugh): That's not a compliment! But it's awfully good.
+ZARA (plain; look=cam; std=established): They never had an empire. They were conquered again and again. In the end their language faded, and the people became part of the people around them. But up one valley in Tajikistan, there are still a few thousand people who speak something that grew out of it. It's called Yaghnobi. So if you listen, you can just about still hear them.
+* sfx page
+ZARA (grand; look=cam): Chapter four. The library cave.
+* show cave full
+ZARA (plain; look=wall; std=established): This is Dunhuang. It's the last green place before the worst of the desert. Going west, you stopped here to pray you'd live. Coming east, you stopped here to say thank you. And for about a thousand years, people cut caves in this cliff, and filled them with paintings and Buddhas. There are nearly five hundred of them.
+ZARA (plain; look=wall; std=established): Because that's the biggest thing that ever came along this road. It wasn't in a bale. Buddhism walked into China out of India and Central Asia, in people's heads. So did others. Christians came, and Manichaeans, and Zoroastrians, and later on Islam.
+* hide
+ZARA (whisper; look=cam; act=lean; std=established): And in the year 1900, a man called Wang Yuanlu, who'd made himself the caretaker, was clearing sand out of one of the caves. And he noticed a crack in the wall. And behind the wall there was a little room. It had been sealed up for about nine hundred years.
+* beat 1.4
+ZARA (excited; look=cam; act=wonder; std=established): It was full! Right to the ceiling. Tens of thousands of scrolls! In Chinese, and Tibetan, and Sogdian, and Sanskrit. There was even a prayer in Hebrew.
+* show dia full
+ZARA (grand; look=wall; std=established): And this. The Diamond Sutra. It has a date on it, and the date comes out as the eleventh of May, 868. It's the oldest dated printed book in the world. And at the end, it says it was made to be given away, for free, to everybody.
+* hide
+ZARA (plain; look=cam; std=established): I'd like to say it all stayed put. It didn't. Foreign explorers came and bought it from Wang by the cartload, for very little, and took it off to London, and Paris, and other places. China still wants it talked about, and it should be. These days libraries across the world are putting it all back together, at least as pictures, so anybody can read it.
+ZARA (tender; look=cam; std=established): And it isn't all holy. There are shopping lists. There are school exercises. There's a letter you could copy out if you'd got drunk at somebody's dinner and had to say sorry.
+* beat 1
+ZARA (warm; look=cam): Twelve hundred years ago. Somebody needed that often enough to have it ready.
+* sfx page
+ZARA (grand; look=cam): Chapter five. What you can't put on a camel.
+* show pap full
+ZARA (plain; look=wall; std=established): If you ask me what the most valuable thing was that ever went along the Silk Roads, it isn't silk. It's this. Paper. The Chinese had been making it for centuries. By the seven hundreds, they were making it in Samarkand.
+ZARA (dry; look=cam; std=legend): There's a famous story that it was given away by Chinese prisoners, after a battle in 751. It's a good story. Paper was very probably there already.
+* hide
+ZARA (excited; look=cam; act=gesture; std=established): But then look! Baghdad gets it. And suddenly there are bookshops. A hundred of them in one street, according to one writer. Then Egypt. Then Spain. Then Italy. And by the time a goldsmith in Germany's got his printing press working, there's something cheap to print on. It had taken paper well over a thousand years to walk there.
+* show sea
+ZARA (plain; look=map; act=map; std=established): And don't forget the sea. Because you can get more on a ship than on a camel, and the wind's free. Sailors learned the monsoon. It blows one way for half the year, and then it turns right round and blows you home. From southern China to India, Arabia, and all the way down to East Africa. There are bits of Chinese porcelain in the beaches at Kilwa.
+* hide
+* sfx page
+ZARA (grand; look=cam): Chapter six. The end of the road.
+* show t full
+ZARA (plain; look=wall; std=established): In the twelve hundreds, the Mongols conquered nearly all of it. It was dreadful. Whole cities were destroyed, and people with them. And then, for about a hundred years, one family held the road from end to end, and it was safer to travel than it had ever been. That's when Marco Polo went. So did plenty of people who didn't write a book about it.
+* show pl full
+ZARA (grave; look=wall; std=theory): And something else travelled, too. In the 1340s, plague came west. It very likely began somewhere in Central Asia. Scientists have found its traces in graves there, from 1338. It moved with the caravans and the ships. Within a few years it had killed something like a third of Europe, or more, and uncounted people across Asia and the Middle East.
+* hide
+* beat 1.2
+ZARA (plain; look=cam; std=established): A road carries whatever's on it. It doesn't choose.
+ZARA (plain; look=cam; std=established): The Mongol empire came apart. The road got dangerous again, and dear. And in 1498 the Portuguese found their own way round to India, by sea. Nobody closed the Silk Road. There wasn't a day. It just got quieter. The sand came back. And some of those cities went so quiet that people forgot there had ever been anybody there.
+* show v full
+ZARA (plain; look=wall; std=debated): So what was it? Historians still argue. Some of them say the trade was smaller than we like to think, mostly local, and that armies did a lot of the spending. I expect that's right. But I'll tell you what I can't get past.
+* hide
+* beat 1
+ZARA (warm; look=cam; act=lean; std=established): Nobody planned it. Nobody owned it. Hardly anybody saw the whole of it. It was just thousands and thousands of people, each of them going as far as the next town. And because they did, there were peaches in Persia, and Roman glass in Korea, and the whole world got paper.
+* beat 1.2
+ZARA (tender; look=cam): And a woman called Miwnay sat down in a town she hated, and wrote to a man who didn't deserve it, and folded the letter up small. And it got here. It took seventeen hundred years. But it did get here.
+* beat 1.6
+ZARA (warm; look=cam; act=hat): That's as far as I go tonight, explorers. Somebody else will take you on from here. They always do.

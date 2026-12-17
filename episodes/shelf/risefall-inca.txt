@@ -1,0 +1,26 @@
+kind: risefall
+title: The empire that ran on string
+source: Wikipedia: Inca Empire | https://en.wikipedia.org/wiki/Inca_Empire
+source: UNESCO, Qhapaq Ñan, Andean Road System | https://whc.unesco.org/en/list/1459/
+panel m = map | Tawantinsuyu ~ The Inca Empire, early 1500s | view -70,-15,52 | area: Inca @ -14,-73,13 | Cusco @ -13.53,-71.97 | Quito @ -0.18,-78.47 | Cajamarca @ -7.16,-78.51
+panel q = picture | wiki:Quipu | A quipu | Numbers, and perhaps more, kept in knots
+panel t = timeline | A hundred years | about 1438: Pachacuti begins to expand | about 1500: From Ecuador to Chile | 1520s: Smallpox. Then civil war | 1532: Pizarro at Cajamarca | 1572: The last stronghold falls
+ZARA (grand; look=cam; act=gesture): Rise and Fall. And goodness, what a rise.
+* show m
+ZARA (plain; look=map; act=map; std=established): In the early fourteen hundreds, the Inca were one small kingdom in one high valley, at Cusco. A century later they ran the largest empire in the Americas. Two and a half thousand miles, top to bottom, along the spine of the Andes. About ten million people.
+* hide
+ZARA (excited; look=cam; act=count; std=established): And they did it with no wheels for transport, no horses, no iron, and no writing as we'd know it.
+* show q full
+* beat .8
+ZARA (warm; look=wall; act=point; std=established): They had this. A quipu. Coloured cords, with knots. A trained reader could run a thumb down it and tell you the harvest, the taxes, and how many people lived in your village.
+ZARA (plain; look=wall; std=debated): Some scholars think they held stories as well as sums. Nobody's managed to read one of those yet.
+* hide
+ZARA (plain; look=cam; act=gesture; std=established): They built about twenty-five thousand miles of road. Runners passed messages from hut to hut, and could cover around a hundred and fifty miles in a day.
+* show t full
+ZARA (grave; look=wall; std=established): Then, in the 1520s, something got there before the Spanish did. Smallpox, most likely, moving down those wonderful roads. It seems to have killed the emperor, and his heir. Two other sons, Huascar and Atahualpa, fought a war over what was left.
+ZARA (plain; look=wall; std=established): Atahualpa won. And days later, in November 1532, Francisco Pizarro walked into Cajamarca with fewer than two hundred men.
+* hide
+ZARA (grave; look=cam; std=established): They took him prisoner. He offered a room full of gold, and he paid it. They killed him anyway.
+* beat 1.2
+ZARA (plain; look=cam; std=established): So it wasn't a handful of men against an empire. It was a handful of men, a plague, a civil war, and thousands of local allies who'd had quite enough of the Inca.
+ZARA (tender; look=cam): The empire fell. But millions of people still speak its language, Quechua, every day. So I'm never quite sure what we mean by fell.

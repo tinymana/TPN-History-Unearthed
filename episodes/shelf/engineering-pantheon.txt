@@ -1,0 +1,22 @@
+kind: engineering
+title: The hole in the roof
+source: Wikipedia: Pantheon, Rome | https://en.wikipedia.org/wiki/Pantheon,_Rome
+source: Wikipedia: Roman concrete | https://en.wikipedia.org/wiki/Roman_concrete
+gag: marble
+panel p = picture | wiki:Pantheon, Rome | The Pantheon | Rome, finished about AD 126
+panel n = number | 43.3 m | Across the dome. And exactly as high
+panel c = card | The dome, from the bottom up | At the base: Heavy stone in the mix, walls about 6 metres thick | Halfway: Lighter brick and tuff | Near the top: Pumice, which floats | At the very top: Nothing at all
+ZARA (grand; look=cam; act=gesture): Ancient Engineering. Let's go and stand in the middle of Rome and look up.
+* show p full
+* beat 1
+ZARA (plain; look=wall; std=established): The Pantheon. It was finished around the year 126, when Hadrian was emperor. And it still has the largest dome of plain, unreinforced concrete in the world. Nobody's beaten it. We'd put steel in. They didn't have steel to put in.
+* show n full
+ZARA (plain; look=wall; std=established): It's forty-three metres across, and forty-three metres from the floor to the top. You could fit a perfect ball inside. They did that on purpose.
+* show c full
+ZARA (excited; look=wall; std=established): And here's the cleverness. It isn't the same concrete all the way up. At the bottom they put heavy rock in the mix. Further up, lighter rock. And round the top, pumice, which is so light that it floats.
+* hide
+ZARA (whisper; look=cam; act=lean; std=established): And right at the crown, where the weight would be worst, they used the lightest material of all. A hole. It's about eight metres wide, and it's open to the sky. When it rains, it rains in. There are little drains in the floor.
+* beat 1
+ZARA (plain; look=cam; std=established): Over the door it says that Marcus Agrippa built it. He didn't. His burned down. Hadrian built this one, and he put the other man's name back.
+ZARA (tender; look=cam): I think about that. He made the greatest room in the world, and he signed it as somebody else.
+ZARA (dry; look=cam; act=sigh): And yes, it would have been painted. They were all painted. Don't start me.

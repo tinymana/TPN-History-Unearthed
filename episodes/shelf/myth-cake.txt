@@ -1,0 +1,20 @@
+kind: myth
+title: Let them eat what?
+source: Wikipedia: Let them eat cake | https://en.wikipedia.org/wiki/Let_them_eat_cake
+source: Wikipedia: Marie Antoinette | https://en.wikipedia.org/wiki/Marie_Antoinette
+panel p = picture | wiki:Marie Antoinette | Marie Antoinette | By Élisabeth Vigée Le Brun
+panel t = timeline | Somebody's got the dates wrong | 1755: Marie Antoinette is born, in Vienna | 1760s: Rousseau writes the story down | 1770: She arrives in France | 1789: The Revolution | 1843: First known printed with her name
+ZARA (grand; look=cam; act=gesture): The people have no bread! And the queen says...
+* beat 1
+ZARA (dry; look=cam): Nothing. She says nothing. She isn't there.
+* show t full
+ZARA (plain; look=wall; std=established): The line turns up in a book by the philosopher Rousseau. He says it was a great princess, and he doesn't say who. And he was writing in the 1760s, when Marie Antoinette was a small girl in Vienna, who had never set foot in France.
+* hide
+ZARA (plain; look=cam; std=established): It isn't even cake. It's brioche. Let them eat brioche. Which is still not helpful, but it does sound nicer.
+ZARA (plain; look=cam; act=lean; std=established): And it wasn't a new joke, either. People had been telling versions of it about out of touch grand ladies for years. Somebody else's queen. Somebody else's pastry.
+* show p full
+ZARA (plain; look=wall; std=established): As far as anybody can tell, nobody pinned it on her during the Revolution at all, and they'd have loved to. They called her everything else. The link to her name seems to come about half a century after her death.
+* hide
+* beat .8
+ZARA (tender; look=cam): I'm not saying she was a saint. She spent a great deal of money while people were hungry. But she was sent abroad to be married at fourteen, and executed at thirty-seven, and the one thing everybody knows she said, she didn't.
+ZARA (dry; look=cam): So if you're ever famous, do say something. Otherwise they'll fill it in for you.

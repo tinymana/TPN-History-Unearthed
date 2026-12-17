@@ -1,0 +1,27 @@
+kind: artifact
+title: The Antikythera mechanism
+source: Wikipedia: Antikythera mechanism | https://en.wikipedia.org/wiki/Antikythera_mechanism
+source: National Archaeological Museum, Athens | https://www.namuseum.gr/en/
+gag: tea
+panel p = picture | wiki:Antikythera mechanism | The Antikythera mechanism | Bronze, more than 2,000 years old
+panel m = map | Antikythera ~ Between Crete and the Peloponnese | view 23.5,37,20 | Antikythera @ 35.86,23.30 | Athens @ 37.98,23.73
+panel t = timeline | A lump, and then a computer | about 100 BC: Roughly when it was made | 1901: Divers bring it up | 1902: Somebody spots a gear | 2005: X-rays read the writing inside
+ZARA (warm; look=cam; act=papers): The Artifact Desk. Today, a lump.
+* beat 1
+ZARA (dry; look=cam): I mean it. For about a year, that's what it was. A green, crusty lump in a box at the back of a museum.
+* show m
+ZARA (plain; look=map; act=map; std=established): It came from here. A tiny Greek island called Antikythera. In nineteen hundred, sponge divers sheltering from a storm found an ancient shipwreck, with marble gods lying all over the seabed.
+* hide
+ZARA (plain; look=cam; act=gesture; std=established): Everybody looked at the statues. Well, you would. Then in 1902, an archaeologist called Valerios Stais noticed that the lump had a wheel in it. A wheel with teeth.
+* show p full
+* beat 1.2
+ZARA (whisper; look=wall; std=established): It's a machine. At least thirty bronze gears, cut by hand, some with teeth about a millimetre long. You turned a handle on the side, and the sky moved.
+ZARA (excited; look=wall; std=established): The sun. The moon. The phases of the moon. It could predict eclipses. It even kept track of when the next Olympic Games were due.
+* show t full
+ZARA (plain; look=wall; std=established): It was built in the second or first century BC. Nothing we know of with gears this fine turns up again for more than a thousand years.
+* hide
+ZARA (disbelief; look=cam; act=wonder): A thousand years! Somebody knew how to do this, and then nobody did.
+ZARA (plain; look=cam; std=debated): Who made it? We don't know. Rhodes is a favourite. Some people whisper about Archimedes, but he was dead before it was finished, so at best it's his homework.
+* beat .8
+ZARA (tender; look=cam; act=lean): And here's what I can't stop thinking about. Nobody makes one of these first. There must have been others. Workshops full. And all we have is the one that sank.
+ZARA (dry; look=cam): So do be kind to lumps. I had one on my desk for a month. It was a scone.

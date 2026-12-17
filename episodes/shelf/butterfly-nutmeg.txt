@@ -1,0 +1,25 @@
+kind: butterfly
+title: The island they swapped for Manhattan
+source: Wikipedia: Run (island) | https://en.wikipedia.org/wiki/Run_(island)
+source: Wikipedia: Treaty of Breda (1667) | https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)
+panel r = map | Run ~ The Banda Islands, Indonesia | view 127,-5,30 | Run @ -4.56,129.68
+panel p = picture | wiki:Nutmeg | Nutmeg | Worth a war, apparently
+panel n = number | 3 km | The length of Run
+ZARA (warm; look=cam): There's a jar in your kitchen that people went to war over. Go and look. I'll wait.
+* show p full
+* beat 1
+ZARA (plain; look=wall; std=established): Nutmeg. In the sixteen hundreds it was worth a fortune in Europe. It made food taste of something, and people believed it could keep off the plague. And it grew in one place.
+* show r
+ZARA (plain; look=map; act=map; std=established): Here. The Banda Islands, a handful of dots in Indonesia. Nowhere else in the world. The Dutch wanted every last tree.
+* hide
+ZARA (grave; look=cam; std=established): I won't dress it up. In 1621 the Dutch East India Company took the islands by force, and killed or enslaved or drove out nearly everybody who lived there. Thousands of people. For a spice.
+* beat 1
+* show n full
+ZARA (plain; look=wall; std=established): But the English had a claim to one tiny island, called Run. It's about two miles long. They'd lost hold of it, and they wouldn't let go of the claim. That went on for nearly half a century.
+* hide
+ZARA (excited; look=cam; act=gesture; std=established): So in 1667 they made peace, and agreed that each side would keep what it was holding. The Dutch kept Run. And the English kept a muddy trading post they'd taken three years before, on the far side of the world. It had been called New Amsterdam.
+* beat 1.4
+ZARA (whisper; look=cam; act=lean; std=established): They'd already changed the name. To New York.
+* beat .8
+ZARA (dry; look=cam): At the time, everybody thought the Dutch had got the better deal. And then somebody worked out you could grow nutmeg in other places.
+ZARA (warm; look=cam; act=shrug): Do be careful what you think is valuable.

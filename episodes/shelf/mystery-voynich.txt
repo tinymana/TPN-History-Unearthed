@@ -1,0 +1,27 @@
+kind: mystery
+title: The book nobody can read
+source: Wikipedia: Voynich manuscript | https://en.wikipedia.org/wiki/Voynich_manuscript
+source: Beinecke Library, Yale University | https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript
+gag: grandmother
+panel p = picture | wiki:Voynich manuscript | The Voynich manuscript | Beinecke Library, Yale University
+panel t = timeline | Six hundred years of not knowing | 1404 to 1438: When the pages were made | 1600s: It turns up in Prague | 1912: Wilfrid Voynich buys it | 1969: Yale is given it | Today: Still no
+panel v = verdict | What do we actually know? | Established: The parchment is from the early 1400s | Debated: Code, lost language, or nonsense | Theory: Nearly one a year, and none has held up
+* sfx wind
+ZARA (whisper; look=cam; act=lean): Close the door, would you? There's a draught. And I want to show you a book.
+* show p full
+* beat 1.4
+ZARA (plain; look=wall; std=established): About two hundred and forty pages. It's full of plants that don't match any plant anybody knows. Circles of stars. Little figures in green pools, joined up by tubes. And every page is covered in writing.
+ZARA (grand; look=wall): Neat writing. Confident writing. Somebody's hand, flowing along, hardly a correction in it.
+* hide
+* beat .8
+ZARA (stern; look=cam): And nobody on Earth can read one word.
+* show t full
+ZARA (plain; look=wall; std=established): The parchment has been carbon dated to the early fourteen hundreds. A book dealer called Wilfrid Voynich bought it in 1912, and spent the rest of his life trying to find out what it was.
+* hide
+ZARA (plain; look=cam; act=count; std=established): Codebreakers have had a go. Some of the very best, from both world wars. Linguists. Computers. Every year or so, somebody announces they've cracked it. Every year or so, it turns out they haven't.
+* show v full
+ZARA (plain; look=wall; std=debated): So is it a code? A language written in an alphabet that only one person used? Or is it a hoax, page after page of beautiful nonsense, made to sell to somebody rich? The patterns in it look a bit like a real language. A bit. That's as far as anyone can honestly go.
+* hide
+ZARA (warm; look=cam): My grandmother looked at it for a long while, and she said, that's a woman who didn't want her brothers reading her recipes.
+* beat 1
+ZARA (tender; look=cam; act=lean): She had no evidence at all. But I'll tell you this. It's six hundred years old, it's had every clever person in the world round to visit, and it has kept its secret. I do rather respect that.

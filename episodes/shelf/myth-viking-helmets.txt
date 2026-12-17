@@ -1,0 +1,23 @@
+kind: myth
+title: About those horns
+source: Wikipedia: Horned helmet | https://en.wikipedia.org/wiki/Horned_helmet
+source: National Museum of Denmark | https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/
+panel g = picture | wiki:Gjermundbu helmet | The Gjermundbu helmet | Norway, 900s. Not a horn on it
+panel b = picture | wiki:Veksø helmets | The Veksø helmets | Denmark, about 900 BC
+panel v = verdict | Did Vikings wear horns? | Established: No horned Viking helmet has ever been found | Established: Bronze Age people did make them, long before | Debated: A few pictures of figures in horns, perhaps for ritual | Legend: Every costume shop you've ever been in
+ZARA (warm; look=cam; act=lean): Myth versus Reality. Close your eyes. Picture a Viking.
+* beat 1.4
+ZARA (dry; look=cam): He's got horns on, hasn't he? On his helmet. He hasn't. I'm so sorry.
+* show g full
+ZARA (plain; look=wall; act=point; std=established): This is what we've actually got. It was found on a farm in Norway in 1943, and it's the most complete Viking Age helmet there is. It's a sensible iron cap, with a guard for the eyes. No horns. No wings. Nothing for anybody to grab hold of.
+* hide
+ZARA (plain; look=cam; act=chop): Because think about it. You're in a fight. Why would you wear handles?
+* show b full
+ZARA (excited; look=wall; std=established): Now, these do have horns. Aren't they gorgeous? They're from Denmark, and they're bronze, and they're from about 900 BC. That's the best part of two thousand years before the Vikings. They were very likely for ceremonies.
+* hide
+ZARA (whisper; look=cam; act=lean; std=established): So who did it? Who put horns on the Vikings? Opera did. In 1876, Wagner staged his Ring cycle at Bayreuth, and his costume designer, Carl Emil Doepler, gave some of the characters horned helmets. And everybody in Europe went, oh, yes.
+* show v full
+ZARA (plain; look=wall; std=debated): In fairness, there are a few images from around that time of figures with horns, perhaps gods, perhaps dancers. But on a raid? No evidence at all.
+* hide
+ZARA (laugh; look=cam; act=laugh): So a thousand years of seafaring, poetry, trade and terror, and we remember the hat from a musical.
+ZARA (dry; look=cam; act=hat): I've nothing against a good hat.

@@ -1,0 +1,25 @@
+kind: mystery
+title: The word on the post
+source: Wikipedia: Roanoke Colony | https://en.wikipedia.org/wiki/Roanoke_Colony
+source: US National Park Service, Fort Raleigh | https://www.nps.gov/fora/index.htm
+panel m = map | Roanoke and Croatoan ~ North Carolina | view -75.6,35.6,4.2 | Roanoke @ 35.94,-75.71 | Croatoan (Hatteras) @ 35.25,-75.55 | route: 35.94,-75.71 > 35.6,-75.6 > 35.25,-75.55
+panel p = picture | wiki:Roanoke Colony | The abandoned settlement | Drawn long afterwards, from imagination
+panel t = timeline | Three years | July 1587: The colonists land | August 1587: Virginia Dare is born. John White sails for help | 1588: The Armada. No ships to spare | August 1590: White gets back
+ZARA (plain; look=cam): In the summer of 1590, a man called John White stepped ashore on Roanoke Island, looking for his family.
+* show t full
+ZARA (plain; look=wall; std=established): Three years earlier he'd been governor of a colony here. About a hundred and fifteen men, women and children. His own granddaughter had been born there, Virginia Dare. They were short of supplies, so he sailed home for help. He meant to be gone a few months.
+ZARA (plain; look=wall; std=established): But England was about to be attacked by the Spanish Armada, and no ship could be spared. It took him three years to get back.
+* hide
+* beat 1
+* sfx wind
+ZARA (whisper; look=cam; std=established): The houses had been taken down. There was nobody there. And carved on a post, in capital letters, was one word. Croatoan.
+* beat 1.6
+ZARA (plain; look=cam; act=lean): Now, people love to stop the story there. They turn the lights down. They say, what could it mean?
+* show m
+ZARA (dry; look=map; act=map; std=established): It means here. Croatoan was an island about fifty miles south, and the people who lived on it were friendly. White knew the word perfectly well. He'd told the colonists, if you move, carve where you're going. And if you're in danger, add a cross.
+ZARA (plain; look=cam; std=established): There was no cross.
+* hide
+ZARA (plain; look=cam; std=established): White tried to sail down and look. A storm drove the ships off, and he never got back. He never found out.
+ZARA (plain; look=cam; std=theory): So the likeliest answer is the kindest one. They went to live with their neighbours. Archaeologists have found English things in Native settlements nearby, though not everybody agrees on what that proves.
+* beat .8
+ZARA (tender; look=cam): We call them the Lost Colony. But they left a note. It was us who lost the address.

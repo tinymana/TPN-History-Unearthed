@@ -1,0 +1,21 @@
+kind: everyday
+title: The pencil that never had any lead
+source: Wikipedia: Pencil | https://en.wikipedia.org/wiki/Pencil
+source: Wikipedia: Nicolas-Jacques Conté | https://en.wikipedia.org/wiki/Nicolas-Jacques_Cont%C3%A9
+panel p = picture | wiki:Pencil | The pencil | Not guilty
+panel m = map | Borrowdale ~ The Lake District, England | view -3,54.3,10 | Borrowdale @ 54.51,-3.17
+panel t = timeline | Getting to the point | 1500s: Graphite found at Borrowdale | 1795: Conté mixes it with clay | 1858: A patent for a pencil with a rubber on the end | 1875: The US Supreme Court says that's just two things stuck together
+ZARA (plain; look=cam): There is no lead in a pencil. There never has been.
+* beat 1
+ZARA (dry; look=cam): I'll give you a moment.
+* show m
+ZARA (plain; look=map; act=map; std=established): It starts up here, in the Lake District, some time in the fifteen hundreds. Somebody found a black, slippery, shiny stuff in the hillside, solid enough to saw into sticks. The story is that a storm blew down a tree, but people do love a storm.
+* hide
+ZARA (plain; look=cam; act=gesture; std=established): The shepherds used it to mark their sheep. It looked rather like lead, so people called it black lead. It's carbon. It's graphite. Chemists didn't work that out for another two hundred years, and by then it was far too late. The name had stuck.
+ZARA (excited; look=cam; act=lean; std=established): It also turned out to be marvellous for lining the moulds for cannonballs. So the mine was guarded, and people smuggled the stuff out. Pencils! On the black market!
+* show t full
+ZARA (plain; look=wall; std=established): Then France went to war with nearly everybody, and couldn't get English graphite. So in 1795 an officer called Conté ground up what poor stuff he had, mixed it with clay, and baked it. More clay, harder pencil. That's still how it's done.
+* hide
+ZARA (plain; look=cam; std=established): And in 1858 an American patented a pencil with a rubber on the end. It went all the way to the Supreme Court, who ruled that it wasn't an invention. It was a pencil, and a rubber.
+* beat 1
+ZARA (warm; look=cam): Which is technically true, and also exactly what they'd have said about a sandwich.

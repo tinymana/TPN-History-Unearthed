@@ -1,0 +1,19 @@
+kind: engineering
+title: The bridge made of grass
+source: Wikipedia: Inca rope bridge | https://en.wikipedia.org/wiki/Inca_rope_bridge
+source: UNESCO, the Q'eswachaka bridge | https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594
+panel p = picture | wiki:Inca rope bridge | Q'eswachaka | Over the Apurímac, in Peru
+panel m = map | Q'eswachaka ~ Near Cusco, Peru | view -73,-13,18 | Q'eswachaka @ -14.38,-71.48 | Cusco @ -13.53,-71.97
+ZARA (warm; look=cam): Ancient Engineering. I'd like you to cross a gorge on some grass.
+* show p full
+* beat 1.2
+ZARA (plain; look=wall; act=point; std=established): This is a real bridge, over a real river, and it's made entirely of grass. The Inca built them all over the Andes, because their roads had to get across some of the deepest valleys on Earth. Spanish horsemen arrived, looked at them swaying, and some of them crawled.
+* show m
+ZARA (plain; look=map; act=map; std=established): There's one left that's still made the old way. It's called Q'eswachaka, and it crosses the Apurímac, a few hours by road from Cusco.
+* hide
+ZARA (excited; look=cam; act=gesture; std=established): And it's the same bridge, and it's also brand new. Because every June, four communities come down to the river and make it again. They pick the grass, and they twist it into cord. They twist the cord into rope, and they plait the rope into cables as thick as your leg. It takes about three days. Then they cut the old one, and let it fall into the water.
+* beat 1.2
+ZARA (plain; look=cam; std=established): There's a perfectly good modern bridge just up the river. They do it anyway. They've been doing it, the families say, for more than five hundred years.
+ZARA (tender; look=cam; act=lean): The Romans built in stone, so it would last. The Inca built in grass, so that people would have to keep meeting up.
+* beat .6
+ZARA (warm; look=cam): I do wonder sometimes which of them was the better engineer.
