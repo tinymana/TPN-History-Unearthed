@@ -16,4 +16,4 @@
 
 **When something goes wrong.** No internet: the shelf and the museum carry on, and pictures it hasn't got are drawn as a plate. No Claude: same. A crash: it starts again in 15 seconds and remembers where it was. The page freezing: OBS reloads it when the dashboard asks. The emergency button plays only the shelf.
 
-**Settings** are in `settings.json`: `daily_usd` is the most Claude can spend in a day, `new_segments_per_day` is how many it writes, `documentaries` turns the long ones on and off, `captions` is for the live picture.
+**Settings** are in `settings.json`: `daily_usd` is the most Claude can spend in a day, `new_segments_per_day` is how many it writes (0 now: new episodes are written in the Claude app, and the key is only for answering viewers, with Haiku), `documentaries` turns the long ones on and off, `captions` is for the live picture.
