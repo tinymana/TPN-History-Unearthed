@@ -30,7 +30,7 @@ class Show(unittest.TestCase):
 
     def test_every_script_reads(s):
         d = os.path.join(E.ROOT, "episodes", "shelf"); L = [script.load(os.path.join(d, f)) for f in os.listdir(d)]; s.assertGreater(len(L), 30); s.assertTrue(all(x["sources"] for x in L if x["kind"] not in ("opening", "fact")), "every episode names its sources")
-        s.assertEqual({x["kind"] for x in L} & {"lost", "mystery", "artifact", "risefall", "mistakes", "heroes", "myth", "before", "everyday", "next", "engineering", "sixty", "unsolved", "first", "meanwhile", "deaths", "butterfly", "ask", "feature", "documentary"}, set(script.KINDS) & {"lost", "mystery", "artifact", "risefall", "mistakes", "heroes", "myth", "before", "everyday", "next", "engineering", "sixty", "unsolved", "first", "meanwhile", "deaths", "butterfly", "ask", "feature", "documentary"})
+        s.assertEqual({x["kind"] for x in L} & {"lost", "mystery", "artifact", "risefall", "mistakes", "heroes", "myth", "before", "everyday", "next", "engineering", "sixty", "unsolved", "first", "meanwhile", "deaths", "butterfly", "feature", "documentary"}, set(script.KINDS) & {"lost", "mystery", "artifact", "risefall", "mistakes", "heroes", "myth", "before", "everyday", "next", "engineering", "sixty", "unsolved", "first", "meanwhile", "deaths", "butterfly", "feature", "documentary"})
     def test_numbers_are_said_properly(s):
         for a, b in (("In 1901, 2,288 men", "In nineteen oh one, two thousand two hundred and eighty-eight men"), ("c. 1460", "around fourteen sixty"), ("the 1600s", "the sixteen hundreds"), ("the 100s BCE", "the one hundreds B C"), ("Ramesses II", "Ramesses the Second"), ("AD 126", "A D one hundred and twenty-six")): s.assertEqual(script.say(a), b)
     def test_museum_dates(s):
@@ -61,7 +61,11 @@ class Show(unittest.TestCase):
         try:
             with s.assertRaises(writer.Broke): s.P.write("sixty", "Antikythera mechanism")
         finally: E.S["daily_usd"] = old
-    def test_questions(s):
+    def test_she_takes_no_questions(s):
+        s.assertEqual((E.S["viewers"], E.S["writer"]), ("off", "off")); s.assertEqual(E.room.submit("z", "Sam", "!ask What was the Antikythera mechanism for?")[0], "ignored")
+        for x in s.P.mem.segments(): s.assertNotRegex(" ".join(l.get("text", "") for l in x["body"]["lines"]), r"(?i)exclamation mark|question of your own")
+    def test_questions_still_work_if_switched_on(s):
+        E.S["viewers"] = "auto"; s.addCleanup(E.S.__setitem__, "viewers", "off")
         sub = lambda t, who="a": E.room.submit(who, "JaneDoe1987", t); s.assertEqual(sub("!ask What was the Antikythera mechanism for?")[0], "ready"); s.assertEqual(sub("!ask fuck you", "b")[0], "rejected"); s.assertEqual(sub("!ask I want to kill myself", "c")[0], "help"); s.assertEqual(sub("hello all", "d")[0], "ignored"); s.assertEqual(sub("!ask why did the Romans go to war with Carthage?", "e")[0], "ready"); s.assertEqual(sub("!ask see www.spam.com now", "f")[0], "rejected")
         E.PULSE["at"] = time.time(); s.P.answer_plain(); r = [dict(x) for x in s.P.mem.q("SELECT * FROM questions WHERE who='a'")][0]; s.assertEqual(r["status"], "made", r["why"]); s.assertTrue(any(q["seg"]["kind"] == "ask" and "Jane Doe" in q["seg"]["lines"][0]["text"] for q in E.QUEUE)); E.PULSE["at"] = 0
     def test_a_day_on_air(s):

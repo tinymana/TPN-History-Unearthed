@@ -1,14 +1,14 @@
-kind: ask
+kind: myth
 title: Did medieval people think the Earth was flat?
 source: Wikipedia: Myth of the flat Earth | https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth
 source: Wikipedia: Eratosthenes | https://en.wikipedia.org/wiki/Eratosthenes
 panel p = picture | wiki:Spherical Earth | A round Earth | From a medieval copy of a book on the heavens
-ZARA (warm; look=cam; act=nod): Ask Dr. Zara. This is one I'm asked a great deal. Did people in the Middle Ages think the Earth was flat?
-ZARA (plain; look=cam; std=established): No. Not educated people, not in Europe, not for a very long time. The Greeks had worked it out. Around 240 BC a librarian called Eratosthenes measured it, with a stick, a shadow, and a well. And he was astonishingly close.
+ZARA (warm; look=cam; act=nod): Here's one that everybody knows. In the Middle Ages, people thought the Earth was flat.
+ZARA (dry; look=cam; std=established): They didn't. Not educated people, not in Europe, not for a very long time. The Greeks had worked it out. Around 240 BC a librarian called Eratosthenes measured it, with a stick, a shadow, and a well. And he was astonishingly close.
 * show p full
 ZARA (plain; look=wall; std=established): Medieval scholars knew that perfectly well. The students' textbook on the heavens was called On the Sphere. There's rather a clue in the title. Kings were painted holding a little globe, and that globe's the world.
 * hide
 ZARA (plain; look=cam; std=established): And Columbus? Nobody told him he'd fall off the edge. They told him it was too far. And they were right! He'd got his sums wrong, and he'd have starved, if there hadn't been two continents in the way.
 ZARA (dry; look=cam; std=established): The flat Earth story was mostly made popular in the eighteen hundreds, by people who wanted the Middle Ages to look silly.
 * beat .6
-ZARA (warm; look=cam; act=lean): It's a comfortable thing, isn't it, to think that everybody before us was a bit dim. They weren't. They just had fewer torches. Got a question of your own? Type exclamation mark, ask, in the chat.
+ZARA (warm; look=cam; act=lean): It's a comfortable thing, isn't it, to think that everybody before us was a bit dim. They weren't. They just had fewer torches.

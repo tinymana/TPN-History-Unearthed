@@ -8,7 +8,7 @@
 "show/research.py": "0640b458b61de20200cb446fc8fffcfcbdb0364c",
 "show/script.py": "5d74d08ebb787428f20012c96f130180c1c350d6",
 "show/server.py": "d431c17621bac72dd00e76af34d7af05d275e800",
-"show/settings.py": "0e4fe486c81d5593b1b30e0cf3efa0b709d7eca2",
+"show/settings.py": "075a79c5fbef4619c8d38f7833ebf6794a248c6e",
 "show/viewers.py": "7e5e06ef6a1735295e2c7e2616822068a152e828",
 "show/voice.py": "3d7540e70989cb1d42c60372735bb555a3b8e10b",
 "show/voice_worker.py": "ecdff08cc4ea2e42373fd9f2611209df01ed0552",
@@ -57,7 +57,6 @@
 "studio/fonts/cinzel-latin-700-normal.woff2": "e30aae05f7c2fe1671c2c65688424c7c68827ecb",
 "episodes/shelf/00-opening.txt": "0203bb6980040a00b2c90260a359c4ace071060c",
 "episodes/shelf/artifact-antikythera.txt": "1d7242ae58aad91cc22793cb0d64d73fba956de7",
-"episodes/shelf/ask-flat-earth.txt": "b7fa5907ab10237fecc6a085539806c4ae3e7468",
 "episodes/shelf/before-faraday.txt": "0826f9c50d72b95b02242f6c032dc07c4033f0ba",
 "episodes/shelf/butterfly-nutmeg.txt": "c586fb7e1bcef2cad0a003f0eaf36d6246e84be5",
 "episodes/shelf/butterfly-tambora.txt": "09af69c7167264da0ea313e65af1a0de3cba8e37",
@@ -83,6 +82,7 @@
 "episodes/shelf/mystery-roanoke.txt": "0356e46a01151b5a3a750d8f4cccaca88a897d95",
 "episodes/shelf/mystery-voynich.txt": "8c4b04012ecf8cbfce86e88060070c0e13660d2c",
 "episodes/shelf/myth-cake.txt": "fefdeec748472de05d9e2b15484029ecb2d2021b",
+"episodes/shelf/myth-flat-earth.txt": "73ed3a9f4ebf7a453879e44a0c93ac8690520912",
 "episodes/shelf/myth-napoleon.txt": "70b2a27e17917e4173172acf63d640df11b1d613",
 "episodes/shelf/myth-viking-helmets.txt": "d20e6cee552452071f8f6e4aabeed878a1162922",
 "episodes/shelf/next-titanic.txt": "6ff1ebffbaa2ae11ececa77a95da432f1b71742e",
@@ -92,5 +92,5 @@
 "episodes/shelf/sixty-printing.txt": "38f55f8dac15681183d324895ea7f93423205261",
 "episodes/shelf/unsolved-alexander.txt": "c8a8f09ceffc8e28ad9c1d64ff187215bfacba8b",
 "episodes/shelf/unsolved-flannan.txt": "4f0602957c54a74aec566dea7d406c84de0fb933",
-"settings.json": "2f15119bb1f39fcd993be0db7be75b274c343bba"
+"settings.json": "17d96784f9f7047d133f1d3bddaaccef621d67e9"
 }

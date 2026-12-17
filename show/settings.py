@@ -1,19 +1,19 @@
 """Everything you might want to change is in settings.json. This file only reads it. Keys live in .env, never here."""
-import json, os, re
+import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT = {
     "block_minutes": 30,            # how long one programming block runs
     "buffer_minutes": 30,           # how much unseen, fully recorded material to keep ready
-    "writer": "auto",               # auto: Claude writes when there's a key. off: the scripts in this folder, and the ones the show makes by itself
+    "writer": "off",                # off: the scripts in this folder, and the ones the show makes by itself. auto: Claude writes too, when there's a key
     "writer_model": "claude-haiku-5-5",    # the cheap one. claude-sonnet-5-5 writes better and costs twenty times as much
     "checker_model": "claude-haiku-5-5",
     "daily_usd": 0.25,             # the most Claude can spend in a day. Hard limit
-    "new_segments_per_day": 0,      # 0: Claude only answers viewers. New episodes are written in the Claude app and arrive with updates
+    "new_segments_per_day": 0,      # new episodes are written in the Claude app and arrive with updates
     "rerun_rest_hours": 10,         # how long before the same segment can air again, when there's a choice
     "captions": False,
     "speed": 1.0,                   # how fast the host talks, 0.85 to 1.15
     "mode": "auto",                 # auto: the channel runs itself. emergency: only the scripts in this folder
-    "viewers": "auto",              # questions from chat. auto: clean ones air. approve: you approve each one. off
+    "viewers": "off",               # Dr. Zara doesn't take questions. auto: clean ones air. approve: you approve each one
     "cooldown_minutes": 20,
     "queue_limit": 40,
     "chat_channel": "https://www.youtube.com/@watchtpn",
@@ -34,23 +34,7 @@ def load(extra=None):
                 if k and not k.startswith("#") and v.strip(): os.environ.setdefault(k.strip(), v.strip().strip('"'))
     except OSError: pass
     if os.environ.get("SHOW_DEMO") == "1": s["demo"] = True
-    if os.environ.get("TPN_NO_SHARED_KEYS") != "1": shared()
     return s
-
-
-def shared():
-    """Keys already on this PC for another show: Claude's from REDACTED, YouTube's from Omar. A line for the key in this show's own .env always wins, even an empty one."""
-    home = os.path.expanduser("~"); own = ""
-    try:
-        with open(os.path.join(ROOT, ".env"), encoding="utf-8-sig") as f: own = f.read()
-    except OSError: pass
-    for name, places in (("ANTHROPIC_API_KEY", (os.path.join(home, "redacted", ".env"),)), ("YOUTUBE_KEY", (os.path.join(home, "omar-voice", "settings.txt"), "D:\\omar-voice\\settings.txt"))):
-        if os.environ.get(name) or any(x.strip().startswith(name + "=") for x in own.splitlines()): continue
-        for p in places:
-            try:
-                with open(p, encoding="utf-8-sig", errors="replace") as f: v = next((x.split("=", 1)[1].strip().strip('"') for x in f if x.strip().startswith(name + "=")), "")
-            except OSError: continue
-            if re.fullmatch(r"[\w-]{20,300}", v): os.environ[name] = v; break
 
 
 def control_key(name):
